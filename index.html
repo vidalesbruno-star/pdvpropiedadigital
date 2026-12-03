@@ -213,9 +213,9 @@
     /* Pie de página con marca gigante */
     .watermark-brand {
       font-family: "InterDisplay", "Inter", sans-serif;
-      font-size: clamp(2.6rem, 12.5vw, 7.2rem);
-      letter-spacing: -0.045em;
-      line-height: 0.9;
+      font-size: clamp(2.1rem, 9.6vw, 6.8rem);
+      letter-spacing: -0.04em;
+      line-height: 1;
       color: var(--tray);
       user-select: none;
     }
@@ -239,23 +239,20 @@
       </nav>
 
       <div class="flex items-center gap-1.5 sm:gap-2 shrink-0">
-        <button type="button" onclick="toggleTheme()" aria-label="Cambiar tema" class="h-8 px-2.5 sm:px-3 rounded-pill bg-control text-fg shadow-button hover:bg-control-hover active:scale-95 transition text-ui-xs cursor-pointer">
-          <span id="theme-label">Oscuro</span>
-        </button>
-        <a href="#oferta" class="h-8 px-3.5 sm:px-4 rounded-pill bg-primary text-primary-foreground shadow-primary hover:bg-primary-hover active:scale-95 transition text-ui-xs inline-flex items-center gap-1">
+        <a href="https://payhip.com/buy?s=1&cart_links%5B%5D=Ul6hX&qty%5BUl6hX%5D=1" target="_blank" rel="noopener noreferrer" class="h-8 px-3.5 sm:px-4 rounded-pill bg-primary text-primary-foreground shadow-primary hover:bg-primary-hover active:scale-95 transition text-ui-xs inline-flex items-center gap-1">
           <span>Acceso · $21</span>
         </a>
       </div>
     </div>
   </header>
 
-  <main class="max-w-5xl mx-auto px-4 sm:px-6 pt-10 sm:pt-16 pb-16 space-y-16 sm:space-y-24">
+  <main class="max-w-5xl mx-auto px-4 sm:px-6 pt-10 sm:pt-16 pb-10 space-y-16 sm:space-y-24">
 
     <!-- 1. HERO CENTRADO ESTILO PATENSIFY + MÉTRICAS DE AUTORIDAD -->
     <section class="text-center max-w-3xl mx-auto space-y-6">
-      <div class="inline-flex items-center gap-2 h-7 px-3.5 rounded-pill bg-surface border shadow-xs text-ui-xs text-fg-muted">
-        <span class="size-1.5 rounded-full bg-brandGreenDeep"></span>
-        <span>De "no sé qué idea elegir" a tu primer activo digital validado</span>
+      <div class="inline-flex items-center justify-center gap-2 min-h-9 py-2 px-4 sm:px-5 rounded-pill bg-surface border shadow-xs text-ui-xs text-fg-muted max-w-full">
+        <span class="size-2 rounded-full bg-brandGreenDeep shrink-0"></span>
+        <span class="leading-snug">De "no sé qué idea elegir" a tu primer activo digital validado</span>
       </div>
 
       <h1 class="hero-title text-fg">
@@ -268,7 +265,7 @@
       </p>
 
       <div class="pt-1 flex flex-col items-center gap-2.5">
-        <a href="#oferta" class="w-full sm:w-auto h-12 px-7 rounded-pill bg-primary text-primary-foreground shadow-primary hover:bg-primary-hover active:scale-[0.99] transition text-ui-sm inline-flex items-center justify-center gap-2">
+        <a href="https://payhip.com/buy?s=1&cart_links%5B%5D=Ul6hX&qty%5BUl6hX%5D=1" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto h-12 px-7 rounded-pill bg-primary text-primary-foreground shadow-primary hover:bg-primary-hover active:scale-[0.99] transition text-ui-sm inline-flex items-center justify-center gap-2">
           <span>Desbloquear Propiedad Digital · $21 USD</span>
           <svg class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
         </a>
@@ -387,9 +384,9 @@
 
         <div class="ui-window dot-matrix-bg p-4 sm:p-8">
           <div class="max-w-lg mx-auto bg-surface rounded-2xl border shadow-md p-4 sm:p-6 space-y-3.5 text-left">
-            <div class="flex items-center justify-between text-ui-xs text-fg-muted border-b pb-2.5">
+            <div class="flex flex-wrap items-center justify-between gap-2 text-ui-xs text-fg-muted border-b pb-3">
               <span>Mensajes listos para copiar y pegar</span>
-              <span class="font-mono text-success-fg">Sin sonar desesperado</span>
+              <span class="font-mono text-success-fg bg-success-subtle px-2.5 py-0.5 rounded-pill shrink-0">Sin sonar desesperado</span>
             </div>
             <div class="bg-subtle rounded-2xl rounded-tl-sm p-3.5 text-body-sm text-fg max-w-[88%]">
               “Vi tu comentario sobre ese tema. Estoy armando una guía práctica para resolverlo en 45 minutos. ¿Qué es lo que más se te complica hoy?”
@@ -397,9 +394,9 @@
             <div class="bg-fg text-fg-inverse rounded-2xl rounded-tr-sm p-3.5 text-body-sm ml-auto max-w-[85%]">
               “Justo eso me quita horas cada semana. Si la sacas este viernes me interesa comprarla.”
             </div>
-            <div class="pt-1 flex items-center justify-between text-ui-xs text-fg-muted">
+            <div class="pt-1 flex flex-wrap items-center justify-between gap-2 text-ui-xs text-fg-muted">
               <span>Confirmas compradores reales antes de terminar</span>
-              <span class="text-success-fg font-semibold">Luz verde ✓</span>
+              <span class="text-success-fg font-semibold shrink-0">Luz verde ✓</span>
             </div>
           </div>
         </div>
@@ -510,11 +507,11 @@
 
           <div class="bg-surface rounded-xl p-4 sm:p-5 border space-y-1.5">
             <div class="flex flex-wrap items-center justify-between gap-2">
-              <div class="text-ui-sm text-fg">★ Bono 2 — Bóveda de Mensajes Directos y Seguimientos sin Sonar Desesperado</div>
+              <div class="text-ui-sm text-fg">★ Bono 2 — Bóveda de Mensajes Directos, WhatsApp y Seguimientos sin Sonar Desesperado</div>
               <span class="font-mono text-ui-xs text-success-fg bg-success-subtle px-2.5 py-0.5 rounded-pill">Valor: $19 USD · Hoy Gratis</span>
             </div>
             <p class="text-body-sm text-fg-muted">
-              Guiones listos para validar y cerrar tus primeras ventas en DMs, WhatsApp, correos y seguimientos naturales a las 48 h, ideal para monetizar incluso antes de tener audiencia.
+              9 guiones cortos listos para copiar y pegar en DMs, WhatsApp y seguimientos naturales a las 48 h, ideal para validar y cerrar tus primeras ventas incluso antes de tener audiencia.
             </p>
           </div>
 
@@ -583,7 +580,7 @@
       </ul>
 
       <div>
-        <a href="#oferta" class="w-full h-14 px-6 rounded-pill bg-primary text-primary-foreground shadow-primary hover:bg-primary-hover active:scale-[0.99] transition text-ui-md flex items-center justify-center gap-2.5 cursor-pointer text-center">
+        <a href="https://payhip.com/buy?s=1&cart_links%5B%5D=Ul6hX&qty%5BUl6hX%5D=1" target="_blank" rel="noopener noreferrer" class="w-full h-14 px-6 rounded-pill bg-primary text-primary-foreground shadow-primary hover:bg-primary-hover active:scale-[0.99] transition text-ui-md flex items-center justify-center gap-2.5 cursor-pointer text-center">
           <span>Obtener Propiedad Digital ahora · $21 USD</span>
           <svg class="size-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
         </a>
@@ -676,28 +673,28 @@
       </div>
     </section>
 
-    <!-- 5. CAPTURA PARA QUIEN AÚN NO ESTÁ LISTO (SUBSTACK EMBED EN FONDO NEGRO) -->
-    <section id="boletin" class="rounded-3xl p-6 sm:p-10 shadow-md space-y-6 text-center" style="background-color: #0A0A0A; color: #FFFFFF;">
-      <div class="space-y-3 max-w-xl mx-auto">
-        <span class="inline-flex items-center h-6 px-3 rounded-pill text-ui-xs" style="background-color: #1F1F1F; color: #E5E5E5; border: 1px solid #333333;">
-          Construye visión de innovador antes de lanzar
+    <!-- 5. CAPTURA ALTERNATIVA (BOLETÍN EN SUBSTACK EN FONDO NEGRO Y TEXTO BLANCO) -->
+    <section id="boletin" class="rounded-3xl p-6 sm:p-10 shadow-md border border-white/10 space-y-6 text-center" style="background-color: #0A0A0A; color: #FFFFFF;">
+      <div class="space-y-2.5 max-w-2xl mx-auto">
+        <span class="inline-flex items-center h-6 px-3 rounded-pill bg-white/10 text-white/85 font-mono text-ui-xs">
+          Recibe gratis mis notas semanales sobre activos digitales y ejecución
         </span>
-        <h2 class="section-title" style="color: #FFFFFF;">Recibe gratis mis notas semanales sobre activos digitales y ejecución</h2>
-        <p class="text-body-md" style="color: #D4D4D4;">
-          Si todavía estás explorando qué idea empaquetar, únete gratis a nuestra edición semanal. Cada semana compartimos ejemplos reales de cómo los mejores referentes estructuran sus ideas, diseños de activos validados y herramientas prácticas directo en tu correo para que detectes oportunidades listas para replicar no solo en tu negocio sino también en tu vida.
+        <h2 class="section-title text-white pt-1">Construye visión de innovador antes de lanzar</h2>
+        <p class="text-body-md text-white/80">
+          Si todavía estás explorando qué idea empaquetar, únete gratis a nuestra semanal. Cada semana compartimos ejemplos reales de cómo los mejores referentes estructuran sus ideas, diseños de activos validados y herramientas prácticas directo en tu correo para que detectes oportunidades listas para replicar no solo en tu negocio sino también en tu vida.
         </p>
       </div>
 
       <div class="flex justify-center overflow-hidden">
-        <iframe src="https://revolucionario.substack.com/embed" width="480" height="320" style="border: 1px solid #2C2C2C; background: white;" frameborder="0" scrolling="no" class="w-full max-w-[480px] rounded-2xl"></iframe>
+        <iframe src="https://revolucionario.substack.com/embed" width="480" height="320" style="border: 1px solid #262626; background: white;" frameborder="0" scrolling="no" class="w-full max-w-[480px] rounded-2xl"></iframe>
       </div>
     </section>
 
   </main>
 
   <!-- Footer minimalista + Watermark gigante estilo Patensify -->
-  <footer class="max-w-5xl mx-auto px-4 sm:px-6 pt-8 pb-10 border-t space-y-10 overflow-hidden">
-    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 text-body-sm text-fg-muted">
+  <footer class="max-w-5xl mx-auto px-4 sm:px-6 pt-6 pb-8 border-t space-y-5 overflow-hidden">
+    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-body-sm text-fg-muted">
       <div class="flex items-center gap-2">
         <span class="tracking-tight text-base text-fg"><span class="font-bold">Propiedad</span><span class="font-light ml-1">Digital</span></span>
         <span>·</span>
@@ -706,23 +703,17 @@
       <div class="flex flex-wrap items-center gap-4 text-ui-xs">
         <a href="#como-funciona" class="hover:text-fg transition">Método</a>
         <a href="#sistema-adentro" class="hover:text-fg transition">Contenido</a>
-        <a href="#oferta" class="hover:text-fg transition">Acceso $21 USD</a>
+        <a href="https://payhip.com/buy?s=1&cart_links%5B%5D=Ul6hX&qty%5BUl6hX%5D=1" target="_blank" rel="noopener noreferrer" class="hover:text-fg transition">Acceso $21 USD</a>
         <a href="#faq" class="hover:text-fg transition">Preguntas</a>
       </div>
     </div>
 
-    <div class="text-center pt-2">
-      <div class="watermark-brand truncate"><span class="font-bold">Propiedad</span><span class="font-light ml-2">Digital</span></div>
+    <div class="text-center">
+      <div class="watermark-brand whitespace-nowrap"><span class="font-bold">Propiedad</span><span class="font-light ml-1.5">Digital</span></div>
     </div>
   </footer>
 
   <script>
-    function toggleTheme() {
-      const isDark = document.documentElement.classList.toggle('dark');
-      const label = document.getElementById('theme-label');
-      if (label) label.textContent = isDark ? 'Claro' : 'Oscuro';
-    }
-
     function updateSim() {
       const price = Math.max(1, parseFloat(document.getElementById('asset-price').value) || 25);
       const breakeven = Math.ceil(21 / price);
