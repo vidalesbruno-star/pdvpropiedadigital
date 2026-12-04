@@ -424,6 +424,163 @@
         </p>
       </div>
 
+      <!-- MOCKUP INTERACTIVO DE ALTA NITIDEZ DE PROPIEDAD DIGITAL POR DENTRO -->
+      <div class="dot-matrix-bg rounded-2xl p-2.5 sm:p-6 border">
+        <div class="bg-surface rounded-2xl border shadow-md overflow-hidden">
+          <!-- Barra superior estilo App / Navegador limpio -->
+          <div class="bg-subtle/90 border-b px-3 sm:px-4 py-2.5 flex flex-wrap items-center justify-between gap-2">
+            <div class="flex items-center gap-1.5">
+              <span class="size-2.5 rounded-full bg-fg-subtle/50"></span>
+              <span class="size-2.5 rounded-full bg-fg-subtle/50"></span>
+              <span class="size-2.5 rounded-full bg-fg-subtle/50"></span>
+              <span class="ml-1.5 font-mono text-[11px] text-fg-muted">Vista previa por dentro</span>
+            </div>
+            <div class="w-full sm:w-auto grid grid-cols-3 sm:flex items-center gap-1 bg-field border rounded-xl sm:rounded-pill p-1 text-xs font-mono">
+              <button type="button" data-preview-tab="inicio" onclick="switchProductPreview('inicio')" class="preview-tab-btn py-1.5 sm:py-1 px-2.5 rounded-lg sm:rounded-pill bg-primary text-primary-foreground transition cursor-pointer text-center">Inicio</button>
+              <button type="button" data-preview-tab="modulo" onclick="switchProductPreview('modulo')" class="preview-tab-btn py-1.5 sm:py-1 px-2.5 rounded-lg sm:rounded-pill text-fg-muted hover:text-fg transition cursor-pointer text-center">Módulo 03</button>
+              <button type="button" data-preview-tab="bonos" onclick="switchProductPreview('bonos')" class="preview-tab-btn py-1.5 sm:py-1 px-2.5 rounded-lg sm:rounded-pill text-fg-muted hover:text-fg transition cursor-pointer text-center">6 Bonos</button>
+            </div>
+          </div>
+
+          <!-- Cuerpo de la App (Sidebar visible en escritorio; limpio y directo en móvil) -->
+          <div class="grid grid-cols-1 md:grid-cols-12">
+            <!-- Sidebar fiel a la aplicación real (solo escritorio para evitar saturación en móvil) -->
+            <div class="hidden md:block md:col-span-4 lg:col-span-3 border-r bg-surface p-3.5 space-y-3 text-left">
+              <div class="flex items-center justify-between pb-2 border-b">
+                <span class="tracking-tight text-sm text-fg"><span class="font-bold">Propiedad</span><span class="font-light ml-1">Digital</span></span>
+                <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-pill bg-success-subtle text-success-fg font-mono text-[10px]">
+                  <span class="size-1.5 rounded-full bg-brandGreenDeep"></span> Vivo
+                </span>
+              </div>
+
+              <div class="space-y-1 text-[11px]">
+                <div class="font-mono text-[10px] uppercase text-fg-subtle px-2">Espacio de trabajo</div>
+                <button type="button" onclick="switchProductPreview('inicio')" id="mock-nav-inicio" class="w-full flex items-center gap-2 px-2.5 py-1.5 rounded-lg bg-primary text-primary-foreground font-medium text-left cursor-pointer">
+                  <span>🏠</span>
+                  <span class="truncate">Inicio y Guía de Uso</span>
+                </button>
+              </div>
+
+              <div class="space-y-1 text-[11px]">
+                <div class="flex items-center justify-between font-mono text-[10px] uppercase text-fg-subtle px-2">
+                  <span>Sistema Central</span>
+                  <span class="text-success-fg">01/07</span>
+                </div>
+                <div class="px-2.5 py-1 rounded-lg text-fg-muted flex items-center gap-2"><span class="font-mono text-[10px] bg-subtle px-1 rounded border">01</span><span class="truncate">8 Principios y Talento</span></div>
+                <div class="px-2.5 py-1 rounded-lg text-fg-muted flex items-center gap-2"><span class="font-mono text-[10px] bg-subtle px-1 rounded border">02</span><span class="truncate">Canal Propio</span></div>
+                <button type="button" onclick="switchProductPreview('modulo')" id="mock-nav-modulo" class="w-full px-2.5 py-1.5 rounded-lg text-fg-muted hover:bg-subtle flex items-center gap-2 text-left cursor-pointer"><span class="font-mono text-[10px] bg-subtle px-1 rounded border">03</span><span class="truncate">Formatos y Ecuación $1K</span></button>
+                <div class="px-2.5 py-1 rounded-lg text-fg-muted flex items-center gap-2"><span class="font-mono text-[10px] bg-subtle px-1 rounded border">04</span><span class="truncate">Laboratorio de Títulos</span></div>
+                <div class="px-2.5 py-1 rounded-lg text-fg-muted flex items-center gap-2"><span class="font-mono text-[10px] bg-subtle px-1 rounded border">05</span><span class="truncate">4 Prompts Conectados</span></div>
+                <div class="px-2.5 py-1 rounded-lg text-fg-muted flex items-center gap-2"><span class="font-mono text-[10px] bg-subtle px-1 rounded border">06</span><span class="truncate">Radar y Cobro Global</span></div>
+                <div class="px-2.5 py-1 rounded-lg text-fg-muted flex items-center gap-2"><span class="font-mono text-[10px] bg-subtle px-1 rounded border">07</span><span class="truncate">Sprint 7d/30d y Tablero</span></div>
+              </div>
+
+              <div class="space-y-1 text-[11px] pt-1 border-t">
+                <div class="flex items-center justify-between font-mono text-[10px] uppercase text-success-fg px-2">
+                  <span>★ 6 Bonos Incluidos</span>
+                  <span class="bg-success-subtle px-1.5 rounded-pill">Activos</span>
+                </div>
+                <button type="button" onclick="switchProductPreview('bonos')" id="mock-nav-bonos" class="w-full px-2.5 py-1.5 rounded-lg text-fg-muted hover:bg-subtle flex items-center gap-2 text-left cursor-pointer">
+                  <span class="font-mono text-[10px] bg-success-subtle text-success-fg px-1 rounded">B1–B6</span>
+                  <span class="truncate">Ver las 6 bóvedas</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Panel derecho dinámico -->
+            <div class="md:col-span-8 lg:col-span-9 bg-canvas/60 p-3.5 sm:p-6 flex flex-col justify-between text-left">
+              <!-- Vista 1: Inicio -->
+              <div id="preview-pane-inicio" class="preview-pane space-y-3.5">
+                <div class="bg-surface rounded-2xl p-4 sm:p-5 border shadow-xs space-y-3">
+                  <div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-pill bg-success-subtle text-success-fg font-mono text-[11px]">
+                    <span class="size-1.5 rounded-full bg-brandGreenDeep"></span>
+                    Producto Vivo · 7 Módulos + 6 Bonos
+                  </div>
+                  <div class="text-ui-md sm:text-ui-lg text-fg">Bienvenido a tu taller operativo de Propiedad Digital</div>
+                  <p class="text-body-sm text-fg-muted">
+                    Avanzas paso a paso mientras tus ejercicios alimentan automáticamente tus prompts y herramientas.
+                  </p>
+                  <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5 text-body-xs">
+                    <div class="bg-subtle/80 p-3 rounded-xl border space-y-1">
+                      <div class="font-mono text-[11px] text-success-fg">1. POR DÓNDE EMPEZAR</div>
+                      <div class="font-semibold text-fg">Avanza poco a poco</div>
+                      <p class="text-fg-muted">Empieza en el Módulo 01 y avanza sin saturarte en 7 días.</p>
+                    </div>
+                    <div class="bg-subtle/80 p-3 rounded-xl border space-y-1">
+                      <div class="font-mono text-[11px] text-success-fg">2. COPILOTO IA</div>
+                      <div class="font-semibold text-fg">Conecta tu IA favorita</div>
+                      <p class="text-fg-muted">Tus respuestas rellenan los prompts de ChatGPT, Claude o Gemini.</p>
+                    </div>
+                    <div class="bg-subtle/80 p-3 rounded-xl border space-y-1">
+                      <div class="font-mono text-[11px] text-success-fg">3. REUTILIZABLE</div>
+                      <div class="font-semibold text-fg">Crea múltiples activos</div>
+                      <p class="text-fg-muted">Reinicia el cuaderno cada vez que lances un nuevo producto.</p>
+                    </div>
+                  </div>
+                  <div class="bg-success-subtle/70 rounded-xl p-3.5 border border-brandGreenDeep/20 flex flex-col sm:flex-row sm:items-center justify-between gap-2.5">
+                    <span class="text-ui-xs text-fg">¿Listo para dar el primer paso hoy?</span>
+                    <button type="button" onclick="switchProductPreview('modulo')" class="w-full sm:w-auto h-9 sm:h-7 px-3.5 rounded-pill bg-primary text-primary-foreground text-xs font-medium cursor-pointer text-center">Ver Módulo 03 →</button>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Vista 2: Módulo 03 -->
+              <div id="preview-pane-modulo" class="preview-pane hidden space-y-3.5">
+                <div class="bg-surface rounded-2xl p-4 sm:p-5 border shadow-xs space-y-3">
+                  <div class="font-mono text-[11px] text-success-fg uppercase">Módulo 03 · Formatos y Ecuación $1,000 USD</div>
+                  <div class="text-ui-md text-fg">Empaqueta tu solución y ponle números reales</div>
+                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-body-xs">
+                    <div class="bg-subtle p-3 rounded-xl border">
+                      <div class="text-fg-muted">Vehículo elegido</div>
+                      <div class="font-semibold text-fg mt-0.5">Guía Visual en Canva + Plantilla Notion</div>
+                    </div>
+                    <div class="bg-subtle p-3 rounded-xl border">
+                      <div class="text-fg-muted">Promesa tangible</div>
+                      <div class="font-semibold text-fg mt-0.5">Ordenar finanzas y cortar fugas en 45 min</div>
+                    </div>
+                  </div>
+                  <div class="grid grid-cols-3 gap-2 text-center pt-1">
+                    <div class="bg-subtle/80 p-2.5 rounded-xl border">
+                      <div class="text-[11px] text-fg-muted">Meta $1K</div>
+                      <div class="font-mono font-bold text-sm text-fg">40 ventas</div>
+                    </div>
+                    <div class="bg-subtle/80 p-2.5 rounded-xl border">
+                      <div class="text-[11px] text-fg-muted">Margen</div>
+                      <div class="font-mono font-bold text-sm text-success-fg">~95 %</div>
+                    </div>
+                    <div class="bg-subtle/80 p-2.5 rounded-xl border">
+                      <div class="text-[11px] text-fg-muted">Recuperas</div>
+                      <div class="font-mono font-bold text-sm text-fg">1 venta</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Vista 3: 6 Bonos -->
+              <div id="preview-pane-bonos" class="preview-pane hidden space-y-3.5">
+                <div class="bg-surface rounded-2xl p-4 sm:p-5 border shadow-xs space-y-3">
+                  <div class="font-mono text-[11px] text-success-fg uppercase">★ 6 Herramientas de Ejecución Desbloqueadas</div>
+                  <div class="text-ui-md text-fg">Todo listo para copiar, filtrar y ejecutar hoy</div>
+                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-body-xs">
+                    <div class="bg-subtle p-3 rounded-xl border"><strong class="text-success-fg font-mono">B1 ·</strong> Directorio buscable de 200 activos rentables</div>
+                    <div class="bg-subtle p-3 rounded-xl border"><strong class="text-success-fg font-mono">B2 ·</strong> Bóveda de 20 guiones DMs y WhatsApp</div>
+                    <div class="bg-subtle p-3 rounded-xl border"><strong class="text-success-fg font-mono">B3 ·</strong> 50 fórmulas de ganchos por nivel de conciencia</div>
+                    <div class="bg-subtle p-3 rounded-xl border"><strong class="text-success-fg font-mono">B4 ·</strong> Arquitectura de Territorio Mental + Prompt IA</div>
+                    <div class="bg-subtle p-3 rounded-xl border"><strong class="text-success-fg font-mono">B5 ·</strong> Secuencia de Convicción en 3 pasos + Prompt</div>
+                    <div class="bg-subtle p-3 rounded-xl border"><strong class="text-success-fg font-mono">B6 ·</strong> Motor Diario P.I.S.A. + 3 Prompts conectados</div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="pt-3 flex flex-wrap items-center justify-between gap-2 text-xs text-fg-muted">
+                <span>Funciona directo en navegador (celular o PC) sin instalar nada</span>
+                <span class="font-mono text-success-fg">Vista interactiva</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
       <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
         <div class="bg-subtle/70 rounded-xl p-4 sm:p-5 border space-y-1.5">
           <div class="flex items-center justify-between gap-2">
@@ -763,6 +920,27 @@
   </footer>
 
   <script>
+    function switchProductPreview(tab) {
+      document.querySelectorAll('.preview-pane').forEach(el => {
+        el.classList.toggle('hidden', el.id !== 'preview-pane-' + tab);
+      });
+      document.querySelectorAll('.preview-tab-btn').forEach(btn => {
+        const isActive = btn.getAttribute('data-preview-tab') === tab;
+        btn.className = isActive
+          ? 'preview-tab-btn py-1.5 sm:py-1 px-2.5 rounded-lg sm:rounded-pill bg-primary text-primary-foreground transition cursor-pointer text-center'
+          : 'preview-tab-btn py-1.5 sm:py-1 px-2.5 rounded-lg sm:rounded-pill text-fg-muted hover:text-fg transition cursor-pointer text-center';
+      });
+      ['inicio', 'modulo', 'bonos'].forEach(key => {
+        const nav = document.getElementById('mock-nav-' + key);
+        if (!nav) return;
+        if (key === tab) {
+          nav.className = 'w-full flex items-center gap-2 px-2.5 py-1.5 rounded-lg bg-primary text-primary-foreground font-medium text-left cursor-pointer';
+        } else {
+          nav.className = 'w-full flex items-center gap-2 px-2.5 py-1.5 rounded-lg text-fg-muted hover:bg-subtle text-left cursor-pointer';
+        }
+      });
+    }
+
     function updateSim() {
       const price = Math.max(1, parseFloat(document.getElementById('asset-price').value) || 25);
       const breakeven = Math.ceil(21 / price);
