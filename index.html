@@ -3,46 +3,28 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Propiedad Digital — Empaqueta lo que Sabes en un Activo Escalable en 7 Días</title>
+  <title>Propiedad Digital — De lo que sabes a tu primer activo de $1,000 USD</title>
   <link rel="stylesheet" href="https://rsms.me/inter/inter.css" />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&display=swap" />
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = {
-      darkMode: 'class',
       theme: {
         extend: {
           colors: {
-            canvas: 'var(--canvas)',
-            tray: 'var(--tray)',
-            inverse: 'var(--inverse)',
-            'inverse-hover': 'var(--inverse-hover)',
-            subtle: 'var(--subtle)',
-            surface: 'var(--surface)',
-            field: 'var(--field)',
-            control: 'var(--control)',
-            'control-hover': 'var(--control-hover)',
-            'field-line': 'var(--field-line)',
-            raised: 'var(--raised)',
-            floating: 'var(--floating)',
-            hover: 'var(--hover)',
-            fg: 'var(--fg)',
-            'fg-muted': 'var(--fg-muted)',
-            'fg-subtle': 'var(--fg-subtle)',
-            'fg-inverse': 'var(--fg-inverse)',
-            'line-focus': 'var(--line-focus)',
-            'line-strong': 'var(--line-strong)',
-            line: 'var(--line)',
-            primary: 'var(--primary)',
-            'primary-hover': 'var(--primary-hover)',
-            'primary-foreground': 'var(--primary-foreground)',
-            'primary-subtle': 'var(--primary-subtle)',
-            danger: 'var(--danger)',
-            'danger-fg': 'var(--danger-fg)',
-            'danger-subtle': 'var(--danger-subtle)',
-            success: 'var(--success)',
-            'success-fg': 'var(--success-fg)',
-            'success-subtle': 'var(--success-subtle)',
+            canvas: '#FAFAFA',
+            surface: '#FFFFFF',
+            subtle: '#F4F4F5',
+            fg: '#0A0A0A',
+            'fg-muted': '#52525B',
+            'fg-subtle': '#A1A1AA',
+            line: '#ECECEE',
+            'line-strong': '#D4D4D8',
+            primary: '#0A0A0A',
+            'primary-hover': '#27272A',
+            'primary-foreground': '#FFFFFF',
+            'success-fg': '#15803D',
+            'success-subtle': '#F0FDF4',
             brandGreen: '#22C55E',
             brandGreenDeep: '#16A34A'
           },
@@ -52,909 +34,545 @@
             mono: ['"DM Mono"', 'ui-monospace', 'monospace']
           },
           borderRadius: {
-            xs: '4px',
-            sm: '6px',
-            md: '8px',
-            lg: '10px',
-            xl: '14px',
-            '2xl': '18px',
-            '3xl': '24px',
             pill: '9999px'
-          },
-          boxShadow: {
-            xs: 'var(--ds-shadow-xs)',
-            sm: 'var(--ds-shadow-sm)',
-            md: 'var(--ds-shadow-md)',
-            card: 'var(--ds-shadow-card)',
-            button: 'var(--ds-shadow-button)',
-            primary: 'var(--ds-shadow-primary)'
           }
         }
       }
     };
   </script>
   <style>
-    :root {
-      --canvas: #FAFAFA;
-      --inverse: #0A0A0A;
-      --inverse-hover: #1F1F1F;
-      --subtle: #F4F4F5;
-      --tray: #E4E4E7;
-      --surface: #FFFFFF;
-      --raised: #FFFFFF;
-      --floating: #FFFFFF;
-      --field: #FFFFFF;
-      --control: #FFFFFF;
-      --control-hover: #F4F4F5;
-      --field-line: #E4E4E7;
-      --hover: rgb(10 10 10 / 0.03);
-      --fg: #0A0A0A;
-      --fg-muted: #52525B;
-      --fg-subtle: #A1A1AA;
-      --fg-inverse: #FFFFFF;
-      --line-focus: #0A0A0A;
-      --line-strong: #D4D4D8;
-      --line: #ECECEE;
-      --primary: #0A0A0A;
-      --primary-hover: #27272A;
-      --primary-foreground: #FFFFFF;
-      --primary-subtle: rgb(10 10 10 / 0.06);
-      --danger: #EF4444;
-      --danger-fg: #991B1B;
-      --danger-subtle: #FEF2F2;
-      --success: #16A34A;
-      --success-fg: #15803D;
-      --success-subtle: #F0FDF4;
-      --ds-shadow-xs: 0 1px 2px 0 rgb(0 0 0 / 0.04);
-      --ds-shadow-sm: 0 2px 6px -1px rgb(0 0 0 / 0.05), 0 1px 2px -1px rgb(0 0 0 / 0.04);
-      --ds-shadow-md: 0 12px 32px -4px rgb(0 0 0 / 0.08), 0 4px 12px -2px rgb(0 0 0 / 0.04);
-      --ds-shadow-card: 0 20px 40px -15px rgb(0 0 0 / 0.08), 0 0 0 1px rgb(0 0 0 / 0.05);
-      --ds-shadow-button: 0 1px 2px 0 rgb(0 0 0 / 0.05), 0 0 0 1px rgb(0 0 0 / 0.08);
-      --ds-shadow-primary: 0 4px 14px 0 rgb(10 10 10 / 0.22);
-    }
-
-    html.dark {
-      --canvas: #0D0D0F;
-      --inverse: #FFFFFF;
-      --inverse-hover: #E4E4E7;
-      --subtle: #16161A;
-      --tray: #1E1E24;
-      --surface: #131316;
-      --raised: #1C1C21;
-      --floating: #24242B;
-      --field: #101013;
-      --control: #1C1C21;
-      --control-hover: #26262D;
-      --field-line: #27272A;
-      --hover: rgb(255 255 255 / 0.04);
-      --fg: #FAFAFA;
-      --fg-muted: #A1A1AA;
-      --fg-subtle: #52525B;
-      --fg-inverse: #0A0A0A;
-      --line-focus: #22C55E;
-      --line-strong: #3F3F46;
-      --line: #222226;
-      --primary: #FAFAFA;
-      --primary-hover: #E4E4E7;
-      --primary-foreground: #0A0A0A;
-      --primary-subtle: rgb(255 255 255 / 0.08);
-      --danger: #F87171;
-      --danger-fg: #FCA5A5;
-      --danger-subtle: rgb(239 68 68 / 0.15);
-      --success: #22C55E;
-      --success-fg: #86EFAC;
-      --success-subtle: rgb(34 197 94 / 0.14);
-      --ds-shadow-xs: 0 1px 2px 0 rgb(0 0 0 / 0.3);
-      --ds-shadow-sm: 0 2px 8px 0 rgb(0 0 0 / 0.4);
-      --ds-shadow-md: 0 16px 36px -4px rgb(0 0 0 / 0.65);
-      --ds-shadow-card: 0 20px 44px -12px rgb(0 0 0 / 0.7), 0 0 0 1px rgb(255 255 255 / 0.07);
-      --ds-shadow-button: 0 0 0 1px #2E2E34, 0 2px 4px 0 rgb(0 0 0 / 0.4);
-      --ds-shadow-primary: 0 4px 16px 0 rgb(255 255 255 / 0.15);
-    }
-
-    *, ::before, ::after {
-      border-color: var(--line);
-      box-sizing: border-box;
-    }
-
-    html {
-      scroll-behavior: smooth;
-      overflow-x: hidden;
-    }
-
+    *, ::before, ::after { border-color: #ECECEE; box-sizing: border-box; }
+    html { scroll-behavior: smooth; overflow-x: hidden; }
     body {
       margin: 0;
-      background-color: var(--canvas);
-      color: var(--fg);
+      background-color: #FAFAFA;
+      color: #0A0A0A;
       font-family: "InterVariable", "Inter", ui-sans-serif, system-ui, sans-serif;
       -webkit-font-smoothing: antialiased;
       overflow-x: hidden;
     }
-
-    .hero-title {
-      font-family: "InterDisplay", "Inter", sans-serif;
-      font-size: clamp(2.15rem, 6vw, 3.65rem);
-      line-height: 1.06;
-      letter-spacing: -0.035em;
-      font-weight: 600;
-    }
-
-    .section-title {
-      font-family: "InterDisplay", "Inter", sans-serif;
-      font-size: clamp(1.65rem, 4.2vw, 2.35rem);
-      line-height: 1.12;
-      letter-spacing: -0.03em;
-      font-weight: 600;
-    }
-
-    .text-ui-lg { font-size: 17px; line-height: 24px; letter-spacing: -0.015em; font-weight: 600; }
-    .text-ui-md { font-size: 15px; line-height: 22px; letter-spacing: -0.01em; font-weight: 600; }
-    .text-ui-sm { font-size: 14px; line-height: 20px; letter-spacing: -0.006em; font-weight: 500; }
-    .text-ui-xs { font-size: 12px; line-height: 16px; letter-spacing: -0.002em; font-weight: 500; }
-    .text-body-lg { font-size: 16px; line-height: 26px; font-weight: 400; }
-    .text-body-md { font-size: 15px; line-height: 24px; font-weight: 400; }
-    .text-body-sm { font-size: 14px; line-height: 21px; font-weight: 400; }
-
     .dot-matrix-bg {
-      background-image: radial-gradient(var(--line-strong) 1.35px, transparent 1.35px);
+      background-image: radial-gradient(#D4D4D8 1.25px, transparent 1.25px);
       background-size: 14px 14px;
     }
-
-    .ui-window {
-      background: var(--surface);
-      border: 1px solid var(--line);
-      border-radius: 18px;
-      box-shadow: var(--ds-shadow-card);
-    }
-
-    .watermark-brand {
-      font-family: "InterDisplay", "Inter", sans-serif;
-      font-size: clamp(2.1rem, 9.6vw, 6.8rem);
-      letter-spacing: -0.04em;
-      line-height: 1;
-      color: var(--tray);
-      user-select: none;
-    }
+    .text-ui-xs { font-size: 12px; line-height: 16px; font-weight: 500; }
+    .text-ui-sm { font-size: 14px; line-height: 20px; font-weight: 500; }
+    .text-ui-md { font-size: 16px; line-height: 24px; font-weight: 500; }
+    .text-ui-lg { font-size: 18px; line-height: 24px; font-weight: 600; }
+    .text-body-xs { font-size: 13px; line-height: 20px; font-weight: 400; }
+    .text-body-sm { font-size: 14px; line-height: 22px; font-weight: 400; }
+    .text-body-md { font-size: 15px; line-height: 24px; font-weight: 400; }
   </style>
 </head>
 <body class="bg-canvas text-fg min-h-screen">
 
+  <!-- Barra de urgencia con fecha límite clara -->
+  <div class="w-full py-2 px-3 sm:px-6 text-center border-b border-white/10" style="background-color: #0A0A0A; color: #FFFFFF;">
+    <div class="max-w-5xl mx-auto flex flex-wrap items-center justify-center gap-x-2 gap-y-1 text-ui-xs">
+      <span class="inline-flex items-center gap-1.5 font-medium">
+        <span class="text-brandGreen">⚡</span>
+        <span><strong>Acceso Fundador ($21 USD)</strong> · Sube a <span class="underline decoration-white/40">$47 USD</span> el Lunes 7 a las 11:59 PM</span>
+      </span>
+    </div>
+  </div>
+
   <!-- Barra de navegación minimalista y móvil-first -->
   <header class="sticky top-0 z-40 bg-canvas/85 backdrop-blur-md border-b">
-    <div class="max-w-5xl mx-auto px-4 sm:px-6 h-14 flex items-center justify-between gap-2">
-      <a href="#" class="flex items-center min-w-0 tracking-tight text-base sm:text-lg text-fg truncate">
-        <span class="font-bold">Propiedad</span><span class="font-light ml-1">Digital</span>
+    <div class="max-w-5xl mx-auto px-4 sm:px-8 h-14 flex items-center justify-between gap-3">
+      <a href="#" class="flex items-center gap-2 tracking-tight text-base text-fg">
+        <span><strong class="font-bold">Propiedad</strong><span class="font-light ml-1">Digital</span></span>
+        <span class="hidden sm:inline-flex items-center gap-1 h-5 px-2 rounded-pill bg-success-subtle text-success-fg font-mono text-[11px]">
+          <span class="size-1.5 rounded-full bg-brandGreenDeep"></span>
+          Taller Interactivo
+        </span>
       </a>
-
       <nav class="hidden md:flex items-center gap-6 text-ui-xs text-fg-muted">
-        <a href="#respaldo" class="hover:text-fg transition">Trayectoria</a>
-        <a href="#como-funciona" class="hover:text-fg transition">Cómo funciona</a>
-        <a href="#sistema-adentro" class="hover:text-fg transition">Contenido</a>
-        <a href="#bonos" class="hover:text-fg transition">6 Bonos</a>
-        <a href="#faq" class="hover:text-fg transition">Preguntas</a>
+        <a href="#sistema-adentro" class="hover:text-fg transition">Por dentro</a>
+        <a href="#modulos" class="hover:text-fg transition">7 Módulos</a>
+        <a href="#bonos" class="hover:text-fg transition">6 Bonos Gratis</a>
+        <a href="#simulador" class="hover:text-fg transition">Ecuación $1K</a>
       </nav>
-
-      <div class="flex items-center gap-1.5 sm:gap-2 shrink-0">
-        <a href="https://payhip.com/buy?s=1&cart_links%5B%5D=Ul6hX&qty%5BUl6hX%5D=1" target="_blank" rel="noopener noreferrer" class="h-8 px-3.5 sm:px-4 rounded-pill bg-primary text-primary-foreground shadow-primary hover:bg-primary-hover active:scale-95 transition text-ui-xs inline-flex items-center gap-1">
-          <span>Acceso · $21</span>
-        </a>
-      </div>
+      <a href="#precio" class="h-9 px-4 rounded-pill bg-primary text-primary-foreground hover:bg-primary-hover transition text-ui-xs inline-flex items-center">
+        Entrar hoy · $21 USD
+      </a>
     </div>
   </header>
 
-  <main class="max-w-5xl mx-auto px-4 sm:px-6 pt-10 sm:pt-16 pb-10 space-y-16 sm:space-y-24">
+  <main class="max-w-5xl mx-auto px-4 sm:px-8 py-10 sm:py-16 space-y-16 sm:space-y-24">
 
-    <!-- 1. HERO CENTRADO + MÉTRICAS DE AUTORIDAD -->
+    <!-- HERO SECTION -->
     <section class="text-center max-w-3xl mx-auto space-y-6">
-      <div class="inline-flex items-center justify-center gap-2 min-h-9 py-2 px-4 sm:px-5 rounded-pill bg-surface border shadow-xs text-ui-xs text-fg-muted max-w-full">
-        <span class="size-2 rounded-full bg-brandGreenDeep shrink-0"></span>
-        <span class="leading-snug">De "no sé qué idea elegir" a tu primer activo digital validado</span>
+      <div class="inline-flex items-center gap-2 h-7 px-3.5 rounded-pill bg-surface border shadow-xs text-fg-muted text-ui-xs">
+        <span class="size-1.5 rounded-full bg-brandGreenDeep"></span>
+        <span>Taller Interactivo Paso a Paso · De la idea al activo validado</span>
       </div>
 
-      <h1 class="hero-title text-fg">
-        <span class="text-fg-subtle block sm:inline">No necesitas más ideas.</span>
-        <span class="block mt-1">Necesitas tu primer activo propio.</span>
+      <h1 class="text-4xl sm:text-6xl font-bold tracking-tight leading-[1.08]">
+        <span class="block text-fg-subtle font-semibold">No necesitas más ideas.</span>
+        <span class="block text-fg">Necesitas tu primer activo propio.</span>
       </h1>
 
-      <p class="text-body-lg text-fg-muted max-w-2xl mx-auto px-1">
-        Aprende a extraer cómo operan los mejores de tu industria, destila tu propia experiencia y convierte ese criterio en un producto digital validado. Todo el sistema para ganar soberanía sobre tu tiempo y alcanzar tus primeros <strong>$1,000 USD</strong> sin audiencia previa.
+      <p class="text-base sm:text-lg text-fg-muted leading-relaxed max-w-2xl mx-auto">
+        Deja de intercambiar tus horas por un techo fijo de ingresos. Accede al taller interactivo con <strong>7 módulos prácticos, prompts conectados con IA y 6 bóvedas de ejecución</strong> para empaquetar tu criterio en un producto digital validado, sin saber programar ni depender de millones de seguidores.
       </p>
 
-      <div class="pt-1 flex flex-col items-center gap-2.5">
-        <a href="https://payhip.com/buy?s=1&cart_links%5B%5D=Ul6hX&qty%5BUl6hX%5D=1" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto h-12 px-7 rounded-pill bg-primary text-primary-foreground shadow-primary hover:bg-primary-hover active:scale-[0.99] transition text-ui-sm inline-flex items-center justify-center gap-2">
-          <span>Desbloquear Propiedad Digital · $21 USD</span>
-          <svg class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+      <div class="flex flex-col sm:flex-row items-center justify-center gap-3 pt-2">
+        <a href="#precio" class="w-full sm:w-auto h-12 px-7 rounded-pill bg-primary text-primary-foreground hover:bg-primary-hover transition text-ui-sm inline-flex items-center justify-center shadow-sm">
+          Desbloquear Propiedad Digital · $21 USD →
         </a>
-        <div class="text-ui-xs text-fg-muted">
-          Pago único <span class="line-through text-fg-subtle">$47 USD</span> · Sin audiencia previa · Garantía de 7 días
-        </div>
+        <a href="#sistema-adentro" class="w-full sm:w-auto h-12 px-6 rounded-pill bg-surface border text-fg hover:bg-subtle transition text-ui-sm inline-flex items-center justify-center">
+          Ver el sistema por dentro
+        </a>
       </div>
 
-      <!-- Visualización de Autoridad y Alcance Real -->
-      <div id="respaldo" class="pt-6">
-        <div class="ui-window dot-matrix-bg p-5 sm:p-8 relative overflow-hidden">
-          <div class="bg-surface/95 backdrop-blur-sm rounded-2xl border p-5 sm:p-7 shadow-sm space-y-5">
-            <div class="flex flex-wrap items-center justify-center gap-2 text-ui-xs text-fg-muted">
-              <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-pill bg-success-subtle text-success-fg">
-                <span class="size-1.5 rounded-full bg-brandGreenDeep"></span>
-                Sistema probado en el mundo real
-              </span>
-              <span>No es teoría improvisada</span>
-            </div>
-
-            <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 sm:gap-6 pt-1">
-              <div class="p-3 rounded-xl bg-subtle/70 border text-center space-y-0.5">
-                <div class="text-2xl sm:text-3xl font-bold tracking-tight text-fg font-mono">+1,000</div>
-                <div class="text-ui-xs text-fg-muted">Clientes acompañados</div>
-              </div>
-              <div class="p-3 rounded-xl bg-subtle/70 border text-center space-y-0.5">
-                <div class="text-2xl sm:text-3xl font-bold tracking-tight text-fg font-mono">+15</div>
-                <div class="text-ui-xs text-fg-muted">Países comprando</div>
-              </div>
-              <div class="p-3 rounded-xl bg-subtle/70 border text-center space-y-0.5">
-                <div class="text-2xl sm:text-3xl font-bold tracking-tight text-fg font-mono">7 años</div>
-                <div class="text-ui-xs text-fg-muted">De trayectoria operativa</div>
-              </div>
-              <div class="p-3 rounded-xl bg-subtle/70 border text-center space-y-0.5">
-                <div class="text-2xl sm:text-3xl font-bold tracking-tight text-brandGreenDeep font-mono">+10M</div>
-                <div class="text-ui-xs text-fg-muted">Alcance mensual</div>
-              </div>
-            </div>
-
-            <p class="text-body-sm text-fg-muted max-w-xl mx-auto">
-              Más de <strong>1,000 clientes en más de 15 países durante 7 años</strong> y un ecosistema de contenido que alcanza a <strong>más de 10 millones de personas mes con mes</strong> respaldan cada paso de este método.
-            </p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 2. CÓMO FUNCIONA (CONVERSACIÓN DIRECTA Y CLARA) -->
-    <section id="como-funciona" class="space-y-12 sm:space-y-16">
-      <!-- Paso 01 -->
-      <div class="space-y-6">
-        <div class="grid grid-cols-1 md:grid-cols-12 gap-4 md:items-end">
-          <div class="md:col-span-7 space-y-2">
-            <span class="font-mono text-ui-xs text-success-fg">01 · Descubre qué puedes vender hoy</span>
-            <h2 class="section-title text-fg">
-              Ya sabes algo por lo que otros pagarían.
-              <span class="text-fg-subtle block sm:inline">Solo falta ordenarlo.</span>
-            </h2>
-          </div>
-          <p class="md:col-span-5 text-body-sm text-fg-muted">
-            No tienes que inventar nada desde cero. Te ayudamos a elegir un problema real que tú ya sabes resolver y a convertirlo en una guía, plantilla o herramienta fácil de usar.
-          </p>
-        </div>
-
-        <div class="ui-window dot-matrix-bg p-4 sm:p-8">
-          <div class="max-w-lg mx-auto bg-surface rounded-2xl border shadow-md p-4 sm:p-6 space-y-4">
-            <div class="flex items-center justify-between border-b pb-3">
-              <div class="flex items-center gap-2">
-                <span class="size-2.5 rounded-full bg-brandGreenDeep"></span>
-                <span class="text-ui-xs font-mono text-fg">TU PUNTO DE PARTIDA</span>
-              </div>
-              <span class="text-ui-xs text-success-fg bg-success-subtle px-2.5 py-0.5 rounded-pill">Paso 1 de 7</span>
-            </div>
-            <div class="space-y-2.5 text-left">
-              <div class="p-3 rounded-xl bg-subtle border flex items-center justify-between gap-3">
-                <div>
-                  <div class="text-ui-xs text-fg">1. Lo que ya sabes hacer</div>
-                  <div class="text-body-sm text-fg-muted">Eso que resuelves fácil y a otros les cuesta horas</div>
-                </div>
-                <span class="size-6 rounded-full bg-fg text-fg-inverse inline-flex items-center justify-center text-xs shrink-0">✓</span>
-              </div>
-              <div class="p-3 rounded-xl bg-subtle border flex items-center justify-between gap-3">
-                <div>
-                  <div class="text-ui-xs text-fg">2. A quién vas a ayudar</div>
-                  <div class="text-body-sm text-fg-muted">Personas con un problema urgente que quieren resolver ya</div>
-                </div>
-                <span class="size-6 rounded-full bg-fg text-fg-inverse inline-flex items-center justify-center text-xs shrink-0">✓</span>
-              </div>
-              <div class="p-3 rounded-xl bg-subtle border flex items-center justify-between gap-3">
-                <div>
-                  <div class="text-ui-xs text-fg">3. Tu primer producto listo</div>
-                  <div class="text-body-sm text-fg-muted">Armado rápido en los mejores formatos sin complicarte</div>
-                </div>
-                <span class="size-6 rounded-full bg-brandGreenDeep text-white inline-flex items-center justify-center text-xs shrink-0">→</span>
-              </div>
-            </div>
-          </div>
-        </div>
+      <div class="flex flex-wrap items-center justify-center gap-x-5 gap-y-2 pt-1 text-body-xs text-fg-muted">
+        <span>✓ Pago único (<span class="line-through">$47 USD</span> después del lunes 7)</span>
+        <span>✓ Actualizaciones incluidas</span>
+        <span>✓ Garantía de 7 días</span>
       </div>
 
-      <!-- Paso 02 -->
-      <div class="space-y-6">
-        <div class="grid grid-cols-1 md:grid-cols-12 gap-4 md:items-end">
-          <div class="md:col-span-7 space-y-2">
-            <span class="font-mono text-ui-xs text-success-fg">02 · Comprueba si la gente lo quiere</span>
-            <h2 class="section-title text-fg">
-              No trabajes semanas a ciegas.
-              <span class="text-fg-subtle block sm:inline">Pruébalo en 48 horas.</span>
-            </h2>
+      <!-- Bloque inferior de respaldo real -->
+      <div class="pt-4">
+        <div class="bg-surface rounded-3xl p-5 sm:p-7 border shadow-xs space-y-5">
+          <div class="flex flex-wrap items-center justify-center gap-2 text-body-xs">
+            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-pill bg-success-subtle text-success-fg font-medium">
+              <span class="size-1.5 rounded-full bg-brandGreenDeep"></span>
+              Sistema probado en el mundo real
+            </span>
+            <span class="text-fg-muted">No es teoría improvisada</span>
           </div>
-          <p class="md:col-span-5 text-body-sm text-fg-muted">
-            Antes de ponerte a crear todo el producto, envías mensajes sencillos a personas interesadas (en tus redes o en grupos abiertos) para confirmar que sí lo quieren comprar.
-          </p>
-        </div>
 
-        <div class="ui-window dot-matrix-bg p-4 sm:p-8">
-          <div class="max-w-lg mx-auto bg-surface rounded-2xl border shadow-md p-4 sm:p-6 space-y-3.5 text-left">
-            <div class="flex flex-wrap items-center justify-between gap-2 text-ui-xs text-fg-muted border-b pb-3">
-              <span>Mensajes listos para copiar y pegar</span>
-              <span class="font-mono text-success-fg bg-success-subtle px-2.5 py-0.5 rounded-pill shrink-0">Sin sonar desesperado</span>
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+            <div class="bg-canvas rounded-2xl p-4 border text-center">
+              <div class="text-2xl sm:text-3xl font-bold tracking-tight text-fg">+1,000</div>
+              <div class="text-body-xs text-fg-muted mt-1">Clientes acompañados</div>
             </div>
-            <div class="bg-subtle rounded-2xl rounded-tl-sm p-3.5 text-body-sm text-fg max-w-[88%]">
-              “Vi tu comentario sobre ese tema. Estoy armando una guía práctica para resolverlo en 45 minutos. ¿Qué es lo que más se te complica hoy?”
+            <div class="bg-canvas rounded-2xl p-4 border text-center">
+              <div class="text-2xl sm:text-3xl font-bold tracking-tight text-fg">+15</div>
+              <div class="text-body-xs text-fg-muted mt-1">Países comprando</div>
             </div>
-            <div class="bg-fg text-fg-inverse rounded-2xl rounded-tr-sm p-3.5 text-body-sm ml-auto max-w-[85%]">
-              “Justo eso me quita horas cada semana. Si la sacas este viernes me interesa comprarla.”
+            <div class="bg-canvas rounded-2xl p-4 border text-center">
+              <div class="text-2xl sm:text-3xl font-bold tracking-tight text-fg">7 años</div>
+              <div class="text-body-xs text-fg-muted mt-1">De trayectoria operativa</div>
             </div>
-            <div class="pt-1 flex flex-wrap items-center justify-between gap-2 text-ui-xs text-fg-muted">
-              <span>Confirmas compradores reales antes de terminar</span>
-              <span class="text-success-fg font-semibold shrink-0">Luz verde ✓</span>
+            <div class="bg-canvas rounded-2xl p-4 border text-center">
+              <div class="text-2xl sm:text-3xl font-bold tracking-tight text-brandGreenDeep">+10M</div>
+              <div class="text-body-xs text-fg-muted mt-1">Alcance mensual</div>
             </div>
           </div>
-        </div>
-      </div>
 
-      <!-- Paso 03 -->
-      <div class="space-y-6">
-        <div class="grid grid-cols-1 md:grid-cols-12 gap-4 md:items-end">
-          <div class="md:col-span-7 space-y-2">
-            <span class="font-mono text-ui-xs text-success-fg">03 · Publica y cobra en dólares</span>
-            <h2 class="section-title text-fg">
-              Lo armas una sola vez.
-              <span class="text-fg-subtle block sm:inline">Lo vendes a cualquier país.</span>
-            </h2>
-          </div>
-          <p class="md:col-span-5 text-body-sm text-fg-muted">
-            Subes tu producto en 15 minutos, recibes pagos con tarjeta o PayPal desde cualquier parte del mundo y con una sola venta ya recuperaste los $21 USD que invertiste hoy.
+          <p class="text-body-xs sm:text-body-sm text-fg-muted max-w-2xl mx-auto">
+            Más de <strong class="text-fg">1,000 clientes en más de 15 países durante 7 años</strong> y un ecosistema de contenido que alcanza a <strong class="text-fg">más de 10 millones de personas mes con mes</strong> respaldan cada paso de este método.
           </p>
         </div>
       </div>
     </section>
 
-    <!-- 3. LO QUE VAS A ENCONTRAR ADENTRO (7 MÓDULOS + 6 BONOS DE EJECUCIÓN INMEDIATA) -->
-    <section id="sistema-adentro" class="ui-window p-5 sm:p-10 space-y-8">
-      <div class="space-y-2 max-w-2xl">
-        <span class="font-mono text-ui-xs text-brandGreenDeep uppercase">El sistema completo por dentro</span>
-        <h2 class="section-title text-fg">Esto es todo lo que vas a encontrar adentro para pasar de cero a tus primeros $1,000 USD</h2>
-        <p class="text-body-md text-fg-muted">
-          7 módulos guiados dentro de un taller interactivo vivo (que actualizamos cada mes) para extraer tu experiencia, validar demanda real y lanzar tu activo digital sin barreras técnicas:
-        </p>
+    <!-- CONTRASTE: HORAS VS PROPIEDAD DIGITAL -->
+    <section class="grid grid-cols-1 md:grid-cols-2 gap-5">
+      <div class="bg-surface rounded-3xl p-6 sm:p-8 border space-y-4">
+        <span class="font-mono text-ui-xs text-fg-muted uppercase">El camino tradicional (Techo fijo)</span>
+        <h2 class="text-xl font-semibold text-fg">Vender tus horas 1 a 1</h2>
+        <ul class="space-y-2.5 text-body-sm text-fg-muted">
+          <li>✕ Si te enfermas o te tomas una semana libre, tus ingresos caen a cero.</li>
+          <li>✕ Repites las mismas explicaciones una y otra vez sin apalancamiento.</li>
+          <li>✕ Compites por precio contra miles de freelancers o empleados.</li>
+          <li>✕ El día solo tiene 24 horas: para ganar el doble tendrías que trabajar el doble.</li>
+        </ul>
       </div>
 
-      <!-- MOCKUP INTERACTIVO DE ALTA NITIDEZ DE PROPIEDAD DIGITAL POR DENTRO -->
-      <div class="dot-matrix-bg rounded-2xl p-2.5 sm:p-6 border">
-        <div class="bg-surface rounded-2xl border shadow-md overflow-hidden">
-          <!-- Barra superior estilo App / Navegador limpio -->
-          <div class="bg-subtle/90 border-b px-3 sm:px-4 py-2.5 flex flex-wrap items-center justify-between gap-2">
+      <div class="bg-surface rounded-3xl p-6 sm:p-8 border-2 border-brandGreenDeep/30 space-y-4">
+        <span class="font-mono text-ui-xs text-success-fg uppercase">El enfoque Propiedad Digital</span>
+        <h2 class="text-xl font-semibold text-fg">Construir activos propios escalables</h2>
+        <ul class="space-y-2.5 text-body-sm text-fg">
+          <li>✓ <strong class="text-brandGreenDeep">Creas una vez, vendes infinitas veces</strong> con márgenes cercanos al 95 %.</li>
+          <li>✓ Empaquetas tu criterio en guías visuales, plantillas Notion o mini-apps con IA.</li>
+          <li>✓ Validas demanda en 48 horas antes de producir el activo completo.</li>
+          <li>✓ Se paga solo con tu primera venta y puedes reutilizar el sistema para crear más activos.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- VISTA PREVIA INTERACTIVA POR DENTRO (OPTIMIZADA PARA MÓVIL Y ESCRITORIO) -->
+    <section id="sistema-adentro" class="space-y-6">
+      <div class="text-center max-w-2xl mx-auto space-y-2">
+        <span class="font-mono text-ui-xs text-success-fg uppercase">Así se ve por dentro</span>
+        <h2 class="text-2xl sm:text-3xl font-bold tracking-tight text-fg">No es un PDF aburrido. Es tu taller interactivo en web.</h2>
+        <p class="text-body-sm text-fg-muted">Explora las pantallas reales donde vas llenando tus ideas y el sistema arma tus números, títulos y prompts automáticamente.</p>
+      </div>
+
+      <div class="dot-matrix-bg rounded-3xl p-3 sm:p-6 border">
+        <div class="bg-surface rounded-2xl border shadow-sm overflow-hidden">
+          <!-- Barra superior de navegador simulado + Tabs táctiles -->
+          <div class="bg-subtle border-b px-3 sm:px-4 py-2.5 flex flex-wrap items-center justify-between gap-2">
             <div class="flex items-center gap-1.5">
-              <span class="size-2.5 rounded-full bg-fg-subtle/50"></span>
-              <span class="size-2.5 rounded-full bg-fg-subtle/50"></span>
-              <span class="size-2.5 rounded-full bg-fg-subtle/50"></span>
-              <span class="ml-1.5 font-mono text-[11px] text-fg-muted">Vista previa por dentro</span>
+              <span class="size-2.5 rounded-full bg-red-400"></span>
+              <span class="size-2.5 rounded-full bg-amber-400"></span>
+              <span class="size-2.5 rounded-full bg-emerald-400"></span>
+              <span class="ml-2 font-mono text-[11px] text-fg-muted hidden sm:inline">app.propiedaddigital.io</span>
             </div>
-            <div class="w-full sm:w-auto grid grid-cols-3 sm:flex items-center gap-1 bg-field border rounded-xl sm:rounded-pill p-1 text-xs font-mono">
-              <button type="button" data-preview-tab="inicio" onclick="switchProductPreview('inicio')" class="preview-tab-btn py-1.5 sm:py-1 px-2.5 rounded-lg sm:rounded-pill bg-primary text-primary-foreground transition cursor-pointer text-center">Inicio</button>
-              <button type="button" data-preview-tab="modulo" onclick="switchProductPreview('modulo')" class="preview-tab-btn py-1.5 sm:py-1 px-2.5 rounded-lg sm:rounded-pill text-fg-muted hover:text-fg transition cursor-pointer text-center">Módulo 03</button>
-              <button type="button" data-preview-tab="bonos" onclick="switchProductPreview('bonos')" class="preview-tab-btn py-1.5 sm:py-1 px-2.5 rounded-lg sm:rounded-pill text-fg-muted hover:text-fg transition cursor-pointer text-center">6 Bonos</button>
+            <div class="flex items-center gap-1.5 w-full sm:w-auto justify-center">
+              <button type="button" data-preview-tab="inicio" onclick="switchProductPreview('inicio')" class="preview-tab-btn px-3 py-1 rounded-pill text-ui-xs bg-primary text-primary-foreground transition cursor-pointer">Inicio</button>
+              <button type="button" data-preview-tab="ecuacion" onclick="switchProductPreview('ecuacion')" class="preview-tab-btn px-3 py-1 rounded-pill text-ui-xs bg-surface border text-fg-muted hover:text-fg transition cursor-pointer">Módulo 03</button>
+              <button type="button" data-preview-tab="bonos" onclick="switchProductPreview('bonos')" class="preview-tab-btn px-3 py-1 rounded-pill text-ui-xs bg-surface border text-fg-muted hover:text-fg transition cursor-pointer">6 Bonos</button>
             </div>
           </div>
 
-          <!-- Cuerpo de la App (Sidebar visible en escritorio; limpio y directo en móvil) -->
-          <div class="grid grid-cols-1 md:grid-cols-12">
-            <!-- Sidebar fiel a la aplicación real (solo escritorio para evitar saturación en móvil) -->
-            <div class="hidden md:block md:col-span-4 lg:col-span-3 border-r bg-surface p-3.5 space-y-3 text-left">
-              <div class="flex items-center justify-between pb-2 border-b">
-                <span class="tracking-tight text-sm text-fg"><span class="font-bold">Propiedad</span><span class="font-light ml-1">Digital</span></span>
-                <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-pill bg-success-subtle text-success-fg font-mono text-[10px]">
-                  <span class="size-1.5 rounded-full bg-brandGreenDeep"></span> Vivo
-                </span>
-              </div>
-
-              <div class="space-y-1 text-[11px]">
-                <div class="font-mono text-[10px] uppercase text-fg-subtle px-2">Espacio de trabajo</div>
-                <button type="button" onclick="switchProductPreview('inicio')" id="mock-nav-inicio" class="w-full flex items-center gap-2 px-2.5 py-1.5 rounded-lg bg-primary text-primary-foreground font-medium text-left cursor-pointer">
-                  <span>🏠</span>
-                  <span class="truncate">Inicio y Guía de Uso</span>
-                </button>
-              </div>
-
-              <div class="space-y-1 text-[11px]">
-                <div class="flex items-center justify-between font-mono text-[10px] uppercase text-fg-subtle px-2">
-                  <span>Sistema Central</span>
-                  <span class="text-success-fg">01/07</span>
-                </div>
-                <div class="px-2.5 py-1 rounded-lg text-fg-muted flex items-center gap-2"><span class="font-mono text-[10px] bg-subtle px-1 rounded border">01</span><span class="truncate">8 Principios y Talento</span></div>
-                <div class="px-2.5 py-1 rounded-lg text-fg-muted flex items-center gap-2"><span class="font-mono text-[10px] bg-subtle px-1 rounded border">02</span><span class="truncate">Canal Propio</span></div>
-                <button type="button" onclick="switchProductPreview('modulo')" id="mock-nav-modulo" class="w-full px-2.5 py-1.5 rounded-lg text-fg-muted hover:bg-subtle flex items-center gap-2 text-left cursor-pointer"><span class="font-mono text-[10px] bg-subtle px-1 rounded border">03</span><span class="truncate">Formatos y Ecuación $1K</span></button>
-                <div class="px-2.5 py-1 rounded-lg text-fg-muted flex items-center gap-2"><span class="font-mono text-[10px] bg-subtle px-1 rounded border">04</span><span class="truncate">Laboratorio de Títulos</span></div>
-                <div class="px-2.5 py-1 rounded-lg text-fg-muted flex items-center gap-2"><span class="font-mono text-[10px] bg-subtle px-1 rounded border">05</span><span class="truncate">4 Prompts Conectados</span></div>
-                <div class="px-2.5 py-1 rounded-lg text-fg-muted flex items-center gap-2"><span class="font-mono text-[10px] bg-subtle px-1 rounded border">06</span><span class="truncate">Radar y Cobro Global</span></div>
-                <div class="px-2.5 py-1 rounded-lg text-fg-muted flex items-center gap-2"><span class="font-mono text-[10px] bg-subtle px-1 rounded border">07</span><span class="truncate">Sprint 7d/30d y Tablero</span></div>
-              </div>
-
-              <div class="space-y-1 text-[11px] pt-1 border-t">
-                <div class="flex items-center justify-between font-mono text-[10px] uppercase text-success-fg px-2">
-                  <span>★ 6 Bonos Incluidos</span>
-                  <span class="bg-success-subtle px-1.5 rounded-pill">Activos</span>
-                </div>
-                <button type="button" onclick="switchProductPreview('bonos')" id="mock-nav-bonos" class="w-full px-2.5 py-1.5 rounded-lg text-fg-muted hover:bg-subtle flex items-center gap-2 text-left cursor-pointer">
-                  <span class="font-mono text-[10px] bg-success-subtle text-success-fg px-1 rounded">B1–B6</span>
-                  <span class="truncate">Ver las 6 bóvedas</span>
-                </button>
-              </div>
+          <div class="flex flex-col md:flex-row min-h-[340px]">
+            <!-- Sidebar visible solo en escritorio -->
+            <div class="hidden md:block w-56 border-r bg-subtle/40 p-3 space-y-1 text-left shrink-0">
+              <div class="px-2 py-1 font-mono text-[10px] uppercase text-fg-subtle">Espacio de Trabajo</div>
+              <button type="button" onclick="switchProductPreview('inicio')" class="w-full text-left px-2.5 py-1.5 rounded-lg text-ui-xs bg-primary text-primary-foreground cursor-pointer">🏠 Inicio y Guía</button>
+              <div class="px-2 pt-2 pb-1 font-mono text-[10px] uppercase text-fg-subtle">Sistema Central</div>
+              <div class="px-2.5 py-1 text-body-xs text-fg-muted">01 · 8 Principios</div>
+              <div class="px-2.5 py-1 text-body-xs text-fg-muted">02 · Canal Propio</div>
+              <button type="button" onclick="switchProductPreview('ecuacion')" class="w-full text-left px-2.5 py-1 text-body-xs text-fg hover:bg-subtle rounded-lg cursor-pointer">03 · Ecuación $1K</button>
+              <div class="px-2.5 py-1 text-body-xs text-fg-muted">04 · Lab de Títulos</div>
+              <div class="px-2.5 py-1 text-body-xs text-fg-muted">05 · 4 Prompts IA</div>
+              <div class="px-2.5 py-1 text-body-xs text-fg-muted">06 · Cobro Global</div>
+              <div class="px-2.5 py-1 text-body-xs text-fg-muted">07 · Sprint 7d/30d</div>
+              <div class="px-2 pt-2 pb-1 font-mono text-[10px] uppercase text-success-fg">★ 6 Bonos Activos</div>
+              <button type="button" onclick="switchProductPreview('bonos')" class="w-full text-left px-2.5 py-1 text-body-xs text-success-fg hover:bg-success-subtle rounded-lg cursor-pointer">Ver Bóvedas B1–B6 →</button>
             </div>
 
-            <!-- Panel derecho dinámico -->
-            <div class="md:col-span-8 lg:col-span-9 bg-canvas/60 p-3.5 sm:p-6 flex flex-col justify-between text-left">
-              <!-- Vista 1: Inicio -->
-              <div id="preview-pane-inicio" class="preview-pane space-y-3.5">
-                <div class="bg-surface rounded-2xl p-4 sm:p-5 border shadow-xs space-y-3">
-                  <div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-pill bg-success-subtle text-success-fg font-mono text-[11px]">
-                    <span class="size-1.5 rounded-full bg-brandGreenDeep"></span>
-                    Producto Vivo · 7 Módulos + 6 Bonos
+            <!-- Contenido dinámico del mockup -->
+            <div class="flex-1 p-4 sm:p-6 text-left">
+              <!-- Pantalla 1: Inicio -->
+              <div id="preview-screen-inicio" class="preview-screen space-y-4">
+                <div class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-pill bg-success-subtle text-success-fg font-mono text-[11px]">
+                  ● Producto Vivo · 7 Módulos + 6 Bonos
+                </div>
+                <h3 class="text-lg sm:text-xl font-semibold text-fg">Bienvenido a tu taller operativo de Propiedad Digital</h3>
+                <p class="text-body-xs text-fg-muted">Avanza pestaña por pestaña, conecta tus respuestas con ChatGPT, Claude o Gemini y reutiliza el sistema para cada nuevo activo.</p>
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5 text-body-xs">
+                  <div class="bg-subtle p-3 rounded-xl border">
+                    <div class="font-mono text-success-fg text-[11px]">1. POR DÓNDE EMPEZAR</div>
+                    <div class="font-medium text-fg mt-0.5">Módulo 01 paso a paso</div>
+                    <p class="text-fg-muted mt-1">Define tu habilidad y cliente ideal en 5 minutos.</p>
                   </div>
-                  <div class="text-ui-md sm:text-ui-lg text-fg">Bienvenido a tu taller operativo de Propiedad Digital</div>
-                  <p class="text-body-sm text-fg-muted">
-                    Avanzas paso a paso mientras tus ejercicios alimentan automáticamente tus prompts y herramientas.
-                  </p>
-                  <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5 text-body-xs">
-                    <div class="bg-subtle/80 p-3 rounded-xl border space-y-1">
-                      <div class="font-mono text-[11px] text-success-fg">1. POR DÓNDE EMPEZAR</div>
-                      <div class="font-semibold text-fg">Avanza poco a poco</div>
-                      <p class="text-fg-muted">Empieza en el Módulo 01 y avanza sin saturarte en 7 días.</p>
-                    </div>
-                    <div class="bg-subtle/80 p-3 rounded-xl border space-y-1">
-                      <div class="font-mono text-[11px] text-success-fg">2. COPILOTO IA</div>
-                      <div class="font-semibold text-fg">Conecta tu IA favorita</div>
-                      <p class="text-fg-muted">Tus respuestas rellenan los prompts de ChatGPT, Claude o Gemini.</p>
-                    </div>
-                    <div class="bg-subtle/80 p-3 rounded-xl border space-y-1">
-                      <div class="font-mono text-[11px] text-success-fg">3. REUTILIZABLE</div>
-                      <div class="font-semibold text-fg">Crea múltiples activos</div>
-                      <p class="text-fg-muted">Reinicia el cuaderno cada vez que lances un nuevo producto.</p>
-                    </div>
+                  <div class="bg-subtle p-3 rounded-xl border">
+                    <div class="font-mono text-success-fg text-[11px]">2. COPILOTO IA</div>
+                    <div class="font-medium text-fg mt-0.5">Prompts autocompletados</div>
+                    <p class="text-fg-muted mt-1">Tus ejercicios alimentan los prompts automáticamente.</p>
                   </div>
-                  <div class="bg-success-subtle/70 rounded-xl p-3.5 border border-brandGreenDeep/20 flex flex-col sm:flex-row sm:items-center justify-between gap-2.5">
-                    <span class="text-ui-xs text-fg">¿Listo para dar el primer paso hoy?</span>
-                    <button type="button" onclick="switchProductPreview('modulo')" class="w-full sm:w-auto h-9 sm:h-7 px-3.5 rounded-pill bg-primary text-primary-foreground text-xs font-medium cursor-pointer text-center">Ver Módulo 03 →</button>
+                  <div class="bg-subtle p-3 rounded-xl border">
+                    <div class="font-mono text-success-fg text-[11px]">3. 6 BONOS LISTOS</div>
+                    <div class="font-medium text-fg mt-0.5">Ejecución inmediata</div>
+                    <p class="text-fg-muted mt-1">200 ideas, 20 guiones DM, 50 ganchos y más.</p>
                   </div>
                 </div>
               </div>
 
-              <!-- Vista 2: Módulo 03 -->
-              <div id="preview-pane-modulo" class="preview-pane hidden space-y-3.5">
-                <div class="bg-surface rounded-2xl p-4 sm:p-5 border shadow-xs space-y-3">
-                  <div class="font-mono text-[11px] text-success-fg uppercase">Módulo 03 · Formatos y Ecuación $1,000 USD</div>
-                  <div class="text-ui-md text-fg">Empaqueta tu solución y ponle números reales</div>
-                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-body-xs">
-                    <div class="bg-subtle p-3 rounded-xl border">
-                      <div class="text-fg-muted">Vehículo elegido</div>
-                      <div class="font-semibold text-fg mt-0.5">Guía Visual en Canva + Plantilla Notion</div>
-                    </div>
-                    <div class="bg-subtle p-3 rounded-xl border">
-                      <div class="text-fg-muted">Promesa tangible</div>
-                      <div class="font-semibold text-fg mt-0.5">Ordenar finanzas y cortar fugas en 45 min</div>
-                    </div>
+              <!-- Pantalla 2: Módulo 03 -->
+              <div id="preview-screen-ecuacion" class="preview-screen hidden space-y-4">
+                <div class="font-mono text-[11px] text-success-fg uppercase">Módulo 03 · Arquitectura y Ecuación $1,000 USD</div>
+                <h3 class="text-lg sm:text-xl font-semibold text-fg">Empaqueta tu activo y calcula tus ventas</h3>
+                <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5 text-center">
+                  <div class="bg-subtle p-3 rounded-xl border">
+                    <div class="text-[11px] text-fg-muted">Meta $1,000</div>
+                    <div class="font-mono font-semibold text-fg text-base">40 ventas</div>
                   </div>
-                  <div class="grid grid-cols-3 gap-2 text-center pt-1">
-                    <div class="bg-subtle/80 p-2.5 rounded-xl border">
-                      <div class="text-[11px] text-fg-muted">Meta $1K</div>
-                      <div class="font-mono font-bold text-sm text-fg">40 ventas</div>
-                    </div>
-                    <div class="bg-subtle/80 p-2.5 rounded-xl border">
-                      <div class="text-[11px] text-fg-muted">Margen</div>
-                      <div class="font-mono font-bold text-sm text-success-fg">~95 %</div>
-                    </div>
-                    <div class="bg-subtle/80 p-2.5 rounded-xl border">
-                      <div class="text-[11px] text-fg-muted">Recuperas</div>
-                      <div class="font-mono font-bold text-sm text-fg">1 venta</div>
-                    </div>
+                  <div class="bg-subtle p-3 rounded-xl border">
+                    <div class="text-[11px] text-fg-muted">Ritmo 30 días</div>
+                    <div class="font-mono font-semibold text-fg text-base">1.3 / día</div>
+                  </div>
+                  <div class="bg-subtle p-3 rounded-xl border">
+                    <div class="text-[11px] text-fg-muted">Margen</div>
+                    <div class="font-mono font-semibold text-success-fg text-base">~95 %</div>
+                  </div>
+                  <div class="bg-subtle p-3 rounded-xl border">
+                    <div class="text-[11px] text-fg-muted">Recuperas $21</div>
+                    <div class="font-mono font-semibold text-fg text-base">1 venta</div>
                   </div>
                 </div>
+                <p class="text-body-xs text-fg-muted">Incluye guía práctica para fabricar tu producto en Canva, Notion o Mini-App con IA en menos de 48 horas.</p>
               </div>
 
-              <!-- Vista 3: 6 Bonos -->
-              <div id="preview-pane-bonos" class="preview-pane hidden space-y-3.5">
-                <div class="bg-surface rounded-2xl p-4 sm:p-5 border shadow-xs space-y-3">
-                  <div class="font-mono text-[11px] text-success-fg uppercase">★ 6 Herramientas de Ejecución Desbloqueadas</div>
-                  <div class="text-ui-md text-fg">Todo listo para copiar, filtrar y ejecutar hoy</div>
-                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-body-xs">
-                    <div class="bg-subtle p-3 rounded-xl border"><strong class="text-success-fg font-mono">B1 ·</strong> Directorio buscable de 200 activos rentables</div>
-                    <div class="bg-subtle p-3 rounded-xl border"><strong class="text-success-fg font-mono">B2 ·</strong> Bóveda de 20 guiones DMs y WhatsApp</div>
-                    <div class="bg-subtle p-3 rounded-xl border"><strong class="text-success-fg font-mono">B3 ·</strong> 50 fórmulas de ganchos por nivel de conciencia</div>
-                    <div class="bg-subtle p-3 rounded-xl border"><strong class="text-success-fg font-mono">B4 ·</strong> Arquitectura de Territorio Mental + Prompt IA</div>
-                    <div class="bg-subtle p-3 rounded-xl border"><strong class="text-success-fg font-mono">B5 ·</strong> Secuencia de Convicción en 3 pasos + Prompt</div>
-                    <div class="bg-subtle p-3 rounded-xl border"><strong class="text-success-fg font-mono">B6 ·</strong> Motor Diario P.I.S.A. + 3 Prompts conectados</div>
-                  </div>
+              <!-- Pantalla 3: Bonos -->
+              <div id="preview-screen-bonos" class="preview-screen hidden space-y-3">
+                <div class="font-mono text-[11px] text-success-fg uppercase">★ 6 Herramientas de Ejecución Desbloqueadas</div>
+                <h3 class="text-lg sm:text-xl font-semibold text-fg">Todo listo para copiar, adaptar y lanzar</h3>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-body-xs">
+                  <div class="bg-success-subtle/60 p-2.5 rounded-xl border border-brandGreenDeep/20"><strong>B1:</strong> Directorio Buscable de 200 Activos en 10 áreas</div>
+                  <div class="bg-success-subtle/60 p-2.5 rounded-xl border border-brandGreenDeep/20"><strong>B2:</strong> Bóveda de 20 Guiones para DMs y WhatsApp</div>
+                  <div class="bg-success-subtle/60 p-2.5 rounded-xl border border-brandGreenDeep/20"><strong>B3:</strong> 50 Fórmulas de Ganchos por Conciencia</div>
+                  <div class="bg-success-subtle/60 p-2.5 rounded-xl border border-brandGreenDeep/20"><strong>B4:</strong> Territorio Mental Propio + Prompt IA</div>
+                  <div class="bg-success-subtle/60 p-2.5 rounded-xl border border-brandGreenDeep/20"><strong>B5:</strong> Secuencia de Convicción en 3 Pasos</div>
+                  <div class="bg-success-subtle/60 p-2.5 rounded-xl border border-brandGreenDeep/20"><strong>B6:</strong> Motor Diario P.I.S.A. + 3 Prompts</div>
                 </div>
-              </div>
-
-              <div class="pt-3 flex flex-wrap items-center justify-between gap-2 text-xs text-fg-muted">
-                <span>Funciona directo en navegador (celular o PC) sin instalar nada</span>
-                <span class="font-mono text-success-fg">Vista interactiva</span>
               </div>
             </div>
           </div>
         </div>
       </div>
+    </section>
 
-      <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
-        <div class="bg-subtle/70 rounded-xl p-4 sm:p-5 border space-y-1.5">
-          <div class="flex items-center justify-between gap-2">
-            <div class="text-ui-sm text-fg">🧭 Los 8 Principios y el Mapa de Vehículos Digitales</div>
-            <span class="font-mono text-ui-xs text-fg-subtle">01</span>
-          </div>
-          <p class="text-body-sm text-fg-muted">Por qué los activos escalables mantienen márgenes cercanos al 95 % sin equipo y cómo empezar yendo solo un paso por delante.</p>
+    <!-- LOS 7 MÓDULOS DEL SISTEMA CENTRAL -->
+    <section id="modulos" class="space-y-6">
+      <div class="text-center max-w-2xl mx-auto space-y-2">
+        <span class="font-mono text-ui-xs text-success-fg uppercase">El Sistema Central</span>
+        <h2 class="text-2xl sm:text-3xl font-bold tracking-tight text-fg">7 Módulos Paso a Paso para Construir y Lanzar en 7 Días</h2>
+        <p class="text-body-sm text-fg-muted">Sin relleno académico. Cada pestaña tiene un ejercicio concreto que te acerca a tener tu enlace de cobro funcionando.</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <div class="bg-surface p-5 rounded-2xl border space-y-1.5">
+          <div class="font-mono text-ui-xs text-success-fg">MÓDULO 01</div>
+          <h3 class="text-ui-md font-semibold text-fg">Los 8 Principios y Extracción de Talento</h3>
+          <p class="text-body-xs text-fg-muted">Identifica qué sabes resolver un paso por delante del promedio y define exactamente a quién vas a ayudar primero.</p>
+        </div>
+        <div class="bg-surface p-5 rounded-2xl border space-y-1.5">
+          <div class="font-mono text-ui-xs text-success-fg">MÓDULO 02</div>
+          <h3 class="text-ui-md font-semibold text-fg">Propiedad Propia y Canal de Distribución</h3>
+          <p class="text-body-xs text-fg-muted">Define tu identidad editorial y configura tu canal directo (perfil social, DMs, WhatsApp o boletín) sin complejidad técnica.</p>
+        </div>
+        <div class="bg-surface p-5 rounded-2xl border space-y-1.5">
+          <div class="font-mono text-ui-xs text-success-fg">MÓDULO 03</div>
+          <h3 class="text-ui-md font-semibold text-fg">Formatos Rentables y Ecuación $1,000 USD</h3>
+          <p class="text-body-xs text-fg-muted">Ancla tu activo en un deseo eterno, elige entre Canva, Notion o Mini-App con IA y calcula tu meta exacta de ventas.</p>
+        </div>
+        <div class="bg-surface p-5 rounded-2xl border space-y-1.5">
+          <div class="font-mono text-ui-xs text-success-fg">MÓDULO 04</div>
+          <h3 class="text-ui-md font-semibold text-fg">Laboratorio Automático de Títulos</h3>
+          <p class="text-body-xs text-fg-muted">Genera 13 combinaciones de título y subtítulo tangible conectadas con tus respuestas para que tu oferta se entienda en 3 segundos.</p>
+        </div>
+        <div class="bg-surface p-5 rounded-2xl border space-y-1.5">
+          <div class="font-mono text-ui-xs text-success-fg">MÓDULO 05</div>
+          <h3 class="text-ui-md font-semibold text-fg">4 Sistemas de Prompts Conectados</h3>
+          <p class="text-body-xs text-fg-muted">Entrevistador de nicho, prueba de demanda en 48 h, redactor de página de ventas y plan diario de 7 días listos para copiar.</p>
+        </div>
+        <div class="bg-surface p-5 rounded-2xl border space-y-1.5">
+          <div class="font-mono text-ui-xs text-success-fg">MÓDULO 06</div>
+          <h3 class="text-ui-md font-semibold text-fg">Radar de Validación y Cobro Global</h3>
+          <p class="text-body-xs text-fg-muted">Configura tu enlace de cobro en dólares (Payhip, Gumroad o Whop) en 15 minutos con entrega automática desde cualquier país.</p>
+        </div>
+        <div class="bg-surface p-5 rounded-2xl border space-y-1.5 md:col-span-2">
+          <div class="font-mono text-ui-xs text-success-fg">MÓDULO 07</div>
+          <h3 class="text-ui-md font-semibold text-fg">Sprint Diario de 7 Días + Hoja de Ruta de 30 Días + Tablero $1K</h3>
+          <p class="text-body-xs text-fg-muted">Checklist interactiva día por día para lanzar esta semana, plan semanal para escalar en 30 días y barra visual de ingresos acumulados.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN DE BONOS (6 HERRAMIENTAS DE EJECUCIÓN INCLUIDAS HOY) -->
+    <section id="bonos" class="space-y-6">
+      <div class="text-center max-w-2xl mx-auto space-y-2">
+        <span class="font-mono text-ui-xs text-success-fg uppercase">★ 6 Herramientas de Ejecución Incluidas Hoy (Valor Real: $142 USD — Hoy Gratis)</span>
+        <h2 class="text-2xl sm:text-3xl font-bold tracking-tight text-fg">Eliminamos cada freno técnico o mental para que pases de cero a tus primeras ventas sin quedarte atascado</h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <!-- BONO 1 -->
+        <div class="bg-surface rounded-3xl p-6 border border-brandGreenDeep/25 space-y-2.5">
+          <div class="font-mono text-ui-xs text-success-fg uppercase">★ BONO 1 · DE LA DUDA A LA IDEA ELEGIDA</div>
+          <h3 class="text-ui-md font-semibold text-fg">Directorio Buscable de 200 Activos Digitales Rentables <span class="text-success-fg font-mono text-xs">(Valor: $27 USD · Gratis)</span></h3>
+          <p class="text-body-sm text-fg-muted">
+            Si hoy tienes mil ideas sueltas pero no sabes cuál sí tiene demanda, aquí filtras 200 estructuras probadas en 10 áreas (finanzas, negocios, productividad, IA, mini-apps, salud, psicología, creativos, idiomas y oficios). Eliges la que encaja contigo y la cargas con 1 clic directo a tu cuaderno de trabajo.
+          </p>
         </div>
 
-        <div class="bg-subtle/70 rounded-xl p-4 sm:p-5 border space-y-1.5">
-          <div class="flex items-center justify-between gap-2">
-            <div class="text-ui-sm text-fg">🧮 La Ecuación de los Primeros $1,000 USD</div>
-            <span class="font-mono text-ui-xs text-fg-subtle">02</span>
-          </div>
-          <p class="text-body-sm text-fg-muted">Calculadora interactiva de precios y ritmo diario para ponerle números exactos a tu idea antes de producirla.</p>
+        <!-- BONO 2 -->
+        <div class="bg-surface rounded-3xl p-6 border border-brandGreenDeep/25 space-y-2.5">
+          <div class="font-mono text-ui-xs text-success-fg uppercase">★ BONO 2 · PRIMERAS VENTAS SIN AUDIENCIA</div>
+          <h3 class="text-ui-md font-semibold text-fg">Bóveda de 20 Guiones Cortos para DMs y WhatsApp + Psicología de Compra <span class="text-success-fg font-mono text-xs">(Valor: $19 USD · Gratis)</span></h3>
+          <p class="text-body-sm text-fg-muted">
+            Para cuando estás empezando o te da pena ofrecer tu trabajo por mensaje. Combina la fuerza de tu contenido orgánico con las 3 ventas en orden (la misma base que escalarás en el Bono 5), una guía para saber cómo responder según el chat y 20 guiones listos (aperturas, diagnóstico, seguimientos 24–48 h, objeciones y testimonios) para convertir conversaciones reales en tus primeras ventas sin sonar invasivo.
+          </p>
         </div>
 
-        <div class="bg-subtle/70 rounded-xl p-4 sm:p-5 border space-y-1.5">
-          <div class="flex items-center justify-between gap-2">
-            <div class="text-ui-sm text-fg">🛠️ Los Mejores Formatos para Crear Activos Digitales</div>
-            <span class="font-mono text-ui-xs text-fg-subtle">03</span>
-          </div>
-          <p class="text-body-sm text-fg-muted">Cómo elegir y estructurar los mejores formatos digitales actuales para empaquetar tu conocimiento rápido y sin barreras técnicas.</p>
+        <!-- BONO 3 -->
+        <div class="bg-surface rounded-3xl p-6 border border-brandGreenDeep/25 space-y-2.5">
+          <div class="font-mono text-ui-xs text-success-fg uppercase">★ BONO 3 · TRÁFICO ORGÁNICO CONSTANTE</div>
+          <h3 class="text-ui-md font-semibold text-fg">50 Fórmulas de Ganchos Universales por Nivel de Conciencia + Mapa de Uso <span class="text-success-fg font-mono text-xs">(Valor: $19 USD · Gratis)</span></h3>
+          <p class="text-body-sm text-fg-muted">
+            Para dejar de publicar contenido que solo recibe likes pero cero preguntas de compra. Incluye los 5 niveles de conciencia, ejemplos reales en distintas industrias, un mapa para saber exactamente dónde pegar cada nivel (posts, historias, página de ventas y mensajes) y 50 plantillas modulares con variables listas para adaptar a tu nicho sin parecer un anuncio.
+          </p>
         </div>
 
-        <div class="bg-subtle/70 rounded-xl p-4 sm:p-5 border space-y-1.5">
-          <div class="flex items-center justify-between gap-2">
-            <div class="text-ui-sm text-fg">🏷️ Laboratorio de Títulos y Subtítulos</div>
-            <span class="font-mono text-ui-xs text-fg-subtle">04</span>
-          </div>
-          <p class="text-body-sm text-fg-muted">Fórmulas probadas y generador automático con 13 combinaciones conectadas a tus ejercicios para elegir un nombre claro que se venda solo.</p>
+        <!-- BONO 4 -->
+        <div class="bg-surface rounded-3xl p-6 border border-brandGreenDeep/25 space-y-2.5">
+          <div class="font-mono text-ui-xs text-success-fg uppercase">★ BONO 4 · CÓMO COBRAR POR LO QUE YA EXISTE GRATIS</div>
+          <h3 class="text-ui-md font-semibold text-fg">Arquitectura de Oferta Única y Territorio Propio + Prompt IA <span class="text-success-fg font-mono text-xs">(Valor: $27 USD · Gratis)</span></h3>
+          <p class="text-body-sm text-fg-muted">
+            Resuelve la duda de “¿por qué alguien me pagaría si ya hay información gratis en internet?”. Incluye ejemplos en 10 industrias, los 4 motores para crear un nombre propio, la regla de ayudar a tu versión pasada e iterar con retroalimentación (respaldada por referentes reales) y un prompt conectado para reclamar tu subcategoría y definir una promesa medible.
+          </p>
         </div>
 
-        <div class="bg-subtle/70 rounded-xl p-4 sm:p-5 border space-y-1.5">
-          <div class="flex items-center justify-between gap-2">
-            <div class="text-ui-sm text-fg">🤖 4 Sistemas de Prompts Conectados</div>
-            <span class="font-mono text-ui-xs text-fg-subtle">05</span>
-          </div>
-          <p class="text-body-sm text-fg-muted">Entrevistador de nicho paso a paso, validador de 48 h, redactor de página de ventas y motor de lanzamiento que se autocompletan con tus respuestas.</p>
+        <!-- BONO 5 -->
+        <div class="bg-surface rounded-3xl p-6 border border-brandGreenDeep/25 space-y-2.5">
+          <div class="font-mono text-ui-xs text-success-fg uppercase">★ BONO 5 · PÁGINA DE COBRO QUE CONVIERTE SIN EXPLICAR DE MÁS</div>
+          <h3 class="text-ui-md font-semibold text-fg">Secuencia de Convicción en 3 Pasos + Prompt IA <span class="text-success-fg font-mono text-xs">(Valor: $25 USD · Gratis)</span></h3>
+          <p class="text-body-sm text-fg-muted">
+            Evita que la gente entre a tu enlace y te diga “lo pienso luego” o “se lo pido gratis a la IA”. Te entrega la secuencia lógica (Urgencia del Cambio → Superioridad del Formato → Confianza en tu Sistema, explicando por qué el cliente muchas veces ni sabe cómo nombrar su dolor y cómo de ahí nacen nuevos productos complementarios) más un prompt que redacta contigo tu página de ventas.
+          </p>
         </div>
 
-        <div class="bg-subtle/70 rounded-xl p-4 sm:p-5 border space-y-1.5">
-          <div class="flex items-center justify-between gap-2">
-            <div class="text-ui-sm text-fg">🔍 Radar de Validación y Plataformas Globales</div>
-            <span class="font-mono text-ui-xs text-fg-subtle">06</span>
-          </div>
-          <p class="text-body-sm text-fg-muted">Cómo validar con tu contenido mediante el Embudo de Conciencia (o en grupos abiertos) y configurar pasarelas para cobrar en dólares en todo el mundo.</p>
+        <!-- BONO 6 -->
+        <div class="bg-surface rounded-3xl p-6 border border-brandGreenDeep/25 space-y-2.5">
+          <div class="font-mono text-ui-xs text-success-fg uppercase">★ BONO 6 · VENTAS CONTINUAS EN 30 MINUTOS A LA SEMANA</div>
+          <h3 class="text-ui-md font-semibold text-fg">Motor de Documentación Diaria (Sistema P.I.S.A.) + 3 Prompts Conectados <span class="text-success-fg font-mono text-xs">(Valor: $25 USD · Gratis)</span></h3>
+          <p class="text-body-sm text-fg-muted">
+            Para no depender de inventar contenido todos los días ni actuar como gurú. Aplicas la lógica de vender tu "viruta" con tu historia y autenticidad humana, documentas tus avances en 30 minutos semanales (Problema → Insight → Solución → Activo) y usas 3 prompts encadenados que entrevistan, eligen formato y redactan tus publicaciones para atraer compradores de forma constante.
+          </p>
         </div>
+      </div>
+    </section>
 
-        <div class="bg-subtle/70 rounded-xl p-4 sm:p-5 border space-y-1.5 sm:col-span-2">
-          <div class="flex items-center justify-between gap-2">
-            <div class="text-ui-sm text-fg">🗓️ Sprint de Ejecución: 7 Días de Lanzamiento + Ruta 30d + Tablero $1,000 USD</div>
-            <span class="font-mono text-ui-xs text-fg-subtle">07</span>
-          </div>
-          <p class="text-body-sm text-fg-muted">Checklist diaria para publicar tu primer activo en 7 días, hoja de ruta semanal de 30 días para escalarlo y rastreador visual acumulado hacia tus primeros $1,000 USD.</p>
+    <!-- SIMULADOR INTERACTIVO DE RETORNO -->
+    <section id="simulador" class="bg-surface rounded-3xl p-6 sm:p-8 border space-y-6">
+      <div class="space-y-1.5">
+        <span class="font-mono text-ui-xs text-success-fg uppercase">Matemática Real · Sin Humo</span>
+        <h2 class="text-xl sm:text-2xl font-bold text-fg">Simula tus primeros $1,000 USD con un solo activo</h2>
+        <p class="text-body-sm text-fg-muted">Mueve los valores para comprobar lo fácil que es recuperar tu acceso de $21 USD.</p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <div class="bg-subtle p-4 rounded-2xl border space-y-1.5">
+          <label for="sim-price" class="block text-ui-xs text-fg-muted">Precio de tu activo digital (USD)</label>
+          <input id="sim-price" type="number" min="5" max="500" value="25" oninput="updateSim()" class="w-full h-10 rounded-xl bg-surface border px-3 font-mono text-ui-md text-fg" />
+        </div>
+        <div class="bg-subtle p-4 rounded-2xl border space-y-1.5">
+          <label for="sim-sales" class="block text-ui-xs text-fg-muted">Copias vendidas en el mes</label>
+          <input id="sim-sales" type="number" min="1" max="1000" value="40" oninput="updateSim()" class="w-full h-10 rounded-xl bg-surface border px-3 font-mono text-ui-md text-fg" />
         </div>
       </div>
 
-      <!-- 6 Bonos de Ejecución Inmediata (Eliminan cada bloqueo del principiante) -->
-      <div id="bonos" class="rounded-2xl p-5 sm:p-7 bg-success-subtle border border-brandGreenDeep/20 space-y-5">
-        <div class="space-y-1.5">
-          <span class="text-ui-xs font-mono text-success-fg uppercase">★ 6 Herramientas de Ejecución Incluidas Hoy (Valor Real: $142 USD — Hoy Gratis)</span>
-          <h3 class="text-ui-lg text-fg">Eliminamos cada freno técnico o mental para que pases de cero a tus primeras ventas sin quedarte atascado</h3>
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 text-center">
+        <div class="bg-success-subtle/70 p-4 rounded-2xl border border-brandGreenDeep/20">
+          <div class="text-ui-xs text-fg-muted">Ingreso total estimado</div>
+          <div id="sim-total" class="text-2xl font-mono font-bold text-success-fg mt-1">$1,000 USD</div>
         </div>
-
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-3.5">
-          <!-- Bono 1 -->
-          <div class="bg-surface rounded-xl p-4 sm:p-5 border space-y-2 flex flex-col justify-between">
-            <div class="space-y-1.5">
-              <div class="flex flex-wrap items-center justify-between gap-2">
-                <span class="font-mono text-ui-xs text-success-fg">★ BONO 1 · DE LA DUDA A LA IDEA ELEGIDA</span>
-                <span class="font-mono text-[11px] text-success-fg bg-success-subtle px-2.5 py-0.5 rounded-pill">Valor: $27 USD · Gratis</span>
-              </div>
-              <div class="text-ui-sm text-fg">Directorio Buscable de 200 Activos Digitales Rentables</div>
-              <p class="text-body-sm text-fg-muted">
-                Si hoy tienes mil ideas sueltas pero no sabes cuál sí tiene demanda, aquí filtras 200 estructuras probadas en 10 áreas (finanzas, negocios, productividad, IA, mini-apps, salud, psicología, creativos, idiomas y oficios). Eliges la que encaja contigo y la cargas con 1 clic directo a tu cuaderno de trabajo.
-              </p>
-            </div>
-          </div>
-
-          <!-- Bono 2 -->
-          <div class="bg-surface rounded-xl p-4 sm:p-5 border space-y-2 flex flex-col justify-between">
-            <div class="space-y-1.5">
-              <div class="flex flex-wrap items-center justify-between gap-2">
-                <span class="font-mono text-ui-xs text-success-fg">★ BONO 2 · PRIMERAS VENTAS SIN AUDIENCIA</span>
-                <span class="font-mono text-[11px] text-success-fg bg-success-subtle px-2.5 py-0.5 rounded-pill">Valor: $19 USD · Gratis</span>
-              </div>
-              <div class="text-ui-sm text-fg">Bóveda de 20 Guiones Cortos para DMs y WhatsApp + Psicología de Compra</div>
-              <p class="text-body-sm text-fg-muted">
-                Para cuando estás empezando o te da pena ofrecer tu trabajo por mensaje. Combina la fuerza de tu contenido orgánico con las 3 ventas en orden (la misma base que escalarás en el Bono 5), una guía para saber cómo responder según el chat y 20 guiones listos (aperturas, diagnóstico, seguimientos 24–48 h, objeciones y testimonios) para convertir conversaciones reales en tus primeras ventas sin sonar invasivo.
-              </p>
-            </div>
-          </div>
-
-          <!-- Bono 3 -->
-          <div class="bg-surface rounded-xl p-4 sm:p-5 border space-y-2 flex flex-col justify-between">
-            <div class="space-y-1.5">
-              <div class="flex flex-wrap items-center justify-between gap-2">
-                <span class="font-mono text-ui-xs text-success-fg">★ BONO 3 · TRÁFICO ORGÁNICO CONSTANTE</span>
-                <span class="font-mono text-[11px] text-success-fg bg-success-subtle px-2.5 py-0.5 rounded-pill">Valor: $19 USD · Gratis</span>
-              </div>
-              <div class="text-ui-sm text-fg">50 Fórmulas de Ganchos Universales por Nivel de Conciencia + Mapa de Uso</div>
-              <p class="text-body-sm text-fg-muted">
-                Para dejar de publicar contenido que solo recibe likes pero cero preguntas de compra. Incluye los 5 niveles de conciencia, ejemplos reales en distintas industrias, un mapa para saber exactamente dónde pegar cada nivel (posts, historias, página de ventas y mensajes) y 50 plantillas modulares con variables listas para adaptar a tu nicho sin parecer un anuncio.
-              </p>
-            </div>
-          </div>
-
-          <!-- Bono 4 -->
-          <div class="bg-surface rounded-xl p-4 sm:p-5 border space-y-2 flex flex-col justify-between">
-            <div class="space-y-1.5">
-              <div class="flex flex-wrap items-center justify-between gap-2">
-                <span class="font-mono text-ui-xs text-success-fg">★ BONO 4 · CÓMO COBRAR POR LO QUE YA EXISTE GRATIS</span>
-                <span class="font-mono text-[11px] text-success-fg bg-success-subtle px-2.5 py-0.5 rounded-pill">Valor: $27 USD · Gratis</span>
-              </div>
-              <div class="text-ui-sm text-fg">Arquitectura de Oferta Única y Territorio Propio + Prompt IA</div>
-              <p class="text-body-sm text-fg-muted">
-                Resuelve la duda de “¿por qué alguien me pagaría si ya hay información gratis en internet?”. Incluye ejemplos en 10 industrias, los 4 motores para crear un nombre propio, la regla de ayudar a tu versión pasada e iterar con retroalimentación (respaldada por referentes reales) y un prompt conectado para reclamar tu subcategoría y definir una promesa medible.
-              </p>
-            </div>
-          </div>
-
-          <!-- Bono 5 -->
-          <div class="bg-surface rounded-xl p-4 sm:p-5 border space-y-2 flex flex-col justify-between">
-            <div class="space-y-1.5">
-              <div class="flex flex-wrap items-center justify-between gap-2">
-                <span class="font-mono text-ui-xs text-success-fg">★ BONO 5 · PÁGINA DE COBRO QUE CONVIERTE SIN EXPLICAR DE MÁS</span>
-                <span class="font-mono text-[11px] text-success-fg bg-success-subtle px-2.5 py-0.5 rounded-pill">Valor: $25 USD · Gratis</span>
-              </div>
-              <div class="text-ui-sm text-fg">Secuencia de Convicción en 3 Pasos + Prompt IA</div>
-              <p class="text-body-sm text-fg-muted">
-                Evita que la gente entre a tu enlace y te diga “lo pienso luego” o “se lo pido gratis a la IA”. Te entrega la secuencia lógica (Urgencia del Cambio → Superioridad del Formato → Confianza en tu Sistema, explicando por qué el cliente muchas veces ni sabe cómo nombrar su dolor y cómo de ahí nacen nuevos productos complementarios) más un prompt que redacta contigo tu página de ventas.
-              </p>
-            </div>
-          </div>
-
-          <!-- Bono 6 -->
-          <div class="bg-surface rounded-xl p-4 sm:p-5 border space-y-2 flex flex-col justify-between">
-            <div class="space-y-1.5">
-              <div class="flex flex-wrap items-center justify-between gap-2">
-                <span class="font-mono text-ui-xs text-success-fg">★ BONO 6 · VENTAS CONTINUAS EN 30 MINUTOS A LA SEMANA</span>
-                <span class="font-mono text-[11px] text-success-fg bg-success-subtle px-2.5 py-0.5 rounded-pill">Valor: $25 USD · Gratis</span>
-              </div>
-              <div class="text-ui-sm text-fg">Motor de Documentación Diaria (Sistema P.I.S.A.) + 3 Prompts Conectados</div>
-              <p class="text-body-sm text-fg-muted">
-                Para no depender de inventar contenido todos los días ni actuar como gurú. Aplicas la lógica de vender tu "viruta" con tu historia y autenticidad humana, documentas tus avances en 30 minutos semanales (Problema → Insight → Solución → Activo) y usas 3 prompts encadenados que entrevistan, eligen formato y redactan tus publicaciones para atraer compradores de forma constante.
-              </p>
-            </div>
-          </div>
+        <div class="bg-subtle p-4 rounded-2xl border">
+          <div class="text-ui-xs text-fg-muted">Promedio diario (30 días)</div>
+          <div id="sim-daily" class="text-2xl font-mono font-bold text-fg mt-1">1.3 ventas</div>
+        </div>
+        <div class="bg-subtle p-4 rounded-2xl border">
+          <div class="text-ui-xs text-fg-muted">Recuperas tus $21 USD en</div>
+          <div id="sim-roi" class="text-2xl font-mono font-bold text-fg mt-1">1 venta(s)</div>
         </div>
       </div>
+    </section>
 
-      <!-- Simulador compacto móvil-friendly -->
-      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 bg-subtle rounded-xl p-4 sm:p-5 border">
+    <!-- TARJETA DE PRECIO Y GARANTÍA -->
+    <section id="precio" class="max-w-xl mx-auto">
+      <div class="bg-surface rounded-3xl p-6 sm:p-10 border-2 border-primary shadow-md space-y-6">
+        <div class="flex items-center justify-between gap-2">
+          <span class="px-3 py-1 rounded-pill bg-success-subtle text-success-fg font-mono text-ui-xs">Acceso Fundador · Pago Único</span>
+          <span class="font-mono text-ui-xs text-fg-muted line-through">$47 USD</span>
+        </div>
+
         <div class="space-y-1">
-          <div class="text-ui-sm text-fg">Matemática directa: recuperas los $21 USD con 1 sola venta</div>
-          <p id="sim-summary" class="text-body-sm text-fg-muted">Si vendes tu activo en <strong>$25 USD</strong>, con tu primer cliente ya estás en ganancia y con <strong>40 ventas</strong> alcanzas tus primeros <strong>$1,000 USD</strong> propios.</p>
-        </div>
-        <div class="flex items-center justify-between sm:justify-end gap-2 shrink-0 pt-2 sm:pt-0 border-t sm:border-t-0">
-          <label for="asset-price" class="text-ui-xs text-fg-muted">Tu precio:</label>
-          <div class="flex items-center gap-1 font-mono text-ui-sm text-fg bg-field border rounded-lg px-2.5 h-10">
-            <span>$</span>
-            <input id="asset-price" type="number" min="5" max="500" value="25" oninput="updateSim()" class="w-12 bg-transparent text-right font-mono text-fg focus:outline-none" />
-            <span class="text-ui-xs text-fg-muted">USD</span>
+          <h2 class="text-2xl sm:text-3xl font-bold text-fg">Propiedad Digital Completo</h2>
+          <div class="flex items-baseline gap-2 pt-1">
+            <span class="text-4xl sm:text-5xl font-bold font-mono text-fg">$21</span>
+            <span class="font-mono text-ui-sm text-fg-muted">USD · Pago único de por vida</span>
           </div>
         </div>
-      </div>
-    </section>
 
-    <!-- 4. OFERTA Y CIERRE DIRECTO -->
-    <section id="oferta" class="ui-window p-5 sm:p-10 border-2 border-fg/15 space-y-6">
-      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b pb-6">
-        <div class="space-y-1.5">
-          <span class="inline-flex items-center h-6 px-3 rounded-pill bg-success-subtle text-success-fg text-ui-xs">
-            Acceso inmediato · Sistema completo + 6 Bonos Gratis ($142 USD)
-          </span>
-          <h2 class="section-title text-fg pt-1">Propiedad Digital · Edición Completa</h2>
-          <p class="text-body-sm text-fg-muted">Taller interactivo vivo con 7 módulos guiados + 6 bonos de ejecución inmediata (200 activos, guiones DM/WhatsApp, 50 ganchos, Territorio Mental, Secuencia de Convicción y Motor P.I.S.A.).</p>
-        </div>
-        <div class="flex sm:flex-col items-baseline sm:items-end justify-between sm:justify-start gap-2 shrink-0 pt-2 sm:pt-0">
-          <div class="text-body-sm text-fg-subtle line-through font-mono">$47.00 USD</div>
-          <div class="text-4xl sm:text-5xl font-bold tracking-tight text-fg">$21 <span class="text-ui-sm text-fg-muted font-normal">USD</span></div>
-        </div>
-      </div>
+        <ul class="space-y-2.5 text-body-sm text-fg">
+          <li>✓ <strong>Taller Interactivo en App Web</strong> (7 módulos paso a paso + calculadoras)</li>
+          <li>✓ <strong>4 Sistemas de Prompts Conectados</strong> con ChatGPT, Claude y Gemini</li>
+          <li>✓ <strong>Bono 1 ($27):</strong> Directorio Buscable de 200 Activos Digitales</li>
+          <li>✓ <strong>Bono 2 ($19):</strong> Bóveda de 20 Guiones DMs y WhatsApp</li>
+          <li>✓ <strong>Bono 3 ($19):</strong> 50 Fórmulas de Ganchos por Conciencia + Mapa</li>
+          <li>✓ <strong>Bono 4 ($27):</strong> Territorio Mental y Oferta Única + Prompt IA</li>
+          <li>✓ <strong>Bono 5 ($25):</strong> Secuencia de Convicción en 3 Pasos + Prompt IA</li>
+          <li>✓ <strong>Bono 6 ($25):</strong> Motor Diario P.I.S.A. + 3 Prompts Conectados</li>
+          <li>✓ <strong>Actualizaciones mensuales incluidas</strong> sin cargos recurrentes</li>
+        </ul>
 
-      <ul class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-body-sm text-fg">
-        <li class="flex items-start gap-2.5 bg-subtle/80 px-4 py-3.5 rounded-xl border">
-          <span class="text-brandGreenDeep font-bold shrink-0">✓</span>
-          <span>7 Módulos Guiados: 8 Principios, Los Mejores Formatos, Laboratorio de Títulos (13 fórmulas) y 4 Prompts Conectados</span>
-        </li>
-        <li class="flex items-start gap-2.5 bg-subtle/80 px-4 py-3.5 rounded-xl border">
-          <span class="text-brandGreenDeep font-bold shrink-0">✓</span>
-          <span>Ejecución y Cobro Global: Radar de Validación, Sprint 7d, Ruta 30d, Pasarelas USD y Tablero $1,000 USD</span>
-        </li>
-        <li class="flex items-start gap-2.5 bg-subtle/80 px-4 py-3.5 rounded-xl border">
-          <span class="text-brandGreenDeep font-bold shrink-0">✓</span>
-          <span>Bonos 1, 2 y 3 Gratis ($65 USD): 200 Activos Digitales + Bóveda 9 Guiones DM/WhatsApp + 50 Ganchos Orgánicos</span>
-        </li>
-        <li class="flex items-start gap-2.5 bg-subtle/80 px-4 py-3.5 rounded-xl border">
-          <span class="text-brandGreenDeep font-bold shrink-0">✓</span>
-          <span>Bonos 4, 5 y 6 Gratis ($77 USD): Territorio Mental Propio + Secuencia de Convicción + Motor Diario P.I.S.A.</span>
-        </li>
-      </ul>
-
-      <div>
-        <a href="https://payhip.com/buy?s=1&cart_links%5B%5D=Ul6hX&qty%5BUl6hX%5D=1" target="_blank" rel="noopener noreferrer" class="w-full h-14 px-6 rounded-pill bg-primary text-primary-foreground shadow-primary hover:bg-primary-hover active:scale-[0.99] transition text-ui-md flex items-center justify-center gap-2.5 cursor-pointer text-center">
-          <span>Obtener Propiedad Digital + 6 Bonos · $21 USD</span>
-          <svg class="size-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+        <a href="#checkout" class="w-full h-12 px-6 rounded-pill bg-primary text-primary-foreground hover:bg-primary-hover transition text-ui-sm inline-flex items-center justify-center font-semibold">
+          Desbloquear Acceso Inmediato · $21 USD →
         </a>
-      </div>
 
-      <div class="bg-subtle rounded-xl p-4 border text-body-sm text-fg-muted">
-        <strong class="text-fg">Garantía de 7 días sin riesgo:</strong> Entra al taller interactivo, explora los 6 bonos y prueba los prompts con tu propia IA. Si sientes que no te facilita crear y lanzar tu primer activo digital, escríbenos dentro de los primeros 7 días y te devolvemos el 100% de tu pago.
-      </div>
-    </section>
-
-    <!-- 4.5 PREGUNTAS FRECUENTES (OBJECIONES RESUELTAS) -->
-    <section id="faq" class="space-y-6">
-      <div class="grid grid-cols-1 md:grid-cols-12 gap-2 md:items-end">
-        <div class="md:col-span-7 space-y-1">
-          <h2 class="section-title text-fg">Preguntas Frecuentes</h2>
+        <div class="bg-subtle p-4 rounded-2xl border text-body-xs text-fg-muted text-center">
+          <strong class="text-fg block mb-0.5">🛡️ Garantía Sin Riesgo de 7 Días</strong>
+          Entra hoy, prueba los 7 módulos y los 6 bonos. Si sientes que no te da claridad para crear y lanzar tu activo digital, te devolvemos el 100 % de tu dinero sin preguntas.
         </div>
-        <p class="md:col-span-5 text-body-sm text-fg-muted md:text-right">Respuestas claras antes de empezar.</p>
-      </div>
-
-      <div class="bg-surface rounded-2xl border shadow-sm divide-y">
-        <details class="p-4 sm:p-6 group" open>
-          <summary class="text-ui-md text-fg cursor-pointer list-none flex items-center justify-between gap-4">
-            <span>1. ¿De verdad puedo lanzar y vender si hoy tengo cero seguidores o no tengo audiencia?</span>
-            <span class="font-mono text-fg-muted group-open:rotate-45 transition-transform text-lg shrink-0">+</span>
-          </summary>
-          <p class="text-body-sm text-fg-muted pt-3">
-            Sí. El sistema está diseñado específicamente para empezar desde cero. En lugar de esperar meses a construir una comunidad grande, utilizas el Radar de Validación (con el Embudo de Conciencia y validación en grupos abiertos) junto con la Bóveda de Mensajes Directos (Bono 2) para validar demanda real y cerrar tus primeras ventas en conversaciones 1 a 1 antes de escalar con contenido.
-          </p>
-        </details>
-
-        <details class="p-4 sm:p-6 group">
-          <summary class="text-ui-md text-fg cursor-pointer list-none flex items-center justify-between gap-4">
-            <span>2. No soy experto ni tengo certificaciones, ¿qué podría vender yo?</span>
-            <span class="font-mono text-fg-muted group-open:rotate-45 transition-transform text-lg shrink-0">+</span>
-          </summary>
-          <p class="text-body-sm text-fg-muted pt-3">
-            No necesitas ser el número uno del mundo; solo necesitas ir un paso adelante de alguien que hoy tiene un problema que tú ya resolviste o sabes estructurar. Dentro del módulo de Los 8 Principios, el Directorio de 200 Activos Digitales (Bono 1) y el Bono 4 de Autoridad Curada aprendes a extraer tu experiencia práctica y empaquetarla como una solución concreta.
-          </p>
-        </details>
-
-        <details class="p-4 sm:p-6 group">
-          <summary class="text-ui-md text-fg cursor-pointer list-none flex items-center justify-between gap-4">
-            <span>3. No sé diseñar ni programar, ¿necesito herramientas caras o conocimientos técnicos?</span>
-            <span class="font-mono text-fg-muted group-open:rotate-45 transition-transform text-lg shrink-0">+</span>
-          </summary>
-          <p class="text-body-sm text-fg-muted pt-3">
-            Cero barreras técnicas. En el módulo Los Mejores Formatos para Crear Activos Digitales te mostramos cómo estructurar productos limpios, funcionales y de alto valor usando herramientas gratuitas y accesibles que ya conoces, sin gastar en software complejo ni pasar semanas peleando con el diseño.
-          </p>
-        </details>
-
-        <details class="p-4 sm:p-6 group">
-          <summary class="text-ui-md text-fg cursor-pointer list-none flex items-center justify-between gap-4">
-            <span>4. Tengo muy poco tiempo libre al día, ¿cuánto tardo en tener mi activo listo?</span>
-            <span class="font-mono text-fg-muted group-open:rotate-45 transition-transform text-lg shrink-0">+</span>
-          </summary>
-          <p class="text-body-sm text-fg-muted pt-3">
-            El sistema elimina la parálisis por análisis. Con el Sprint de Ejecución de 7 Días, los 4 Sistemas de Prompts Conectados y el Motor de Documentación Diaria P.I.S.A. (Bono 6), avanzas en bloques cortos y enfocados cada día: el día 1 eliges y validas tu idea, entre el día 2 y el 5 construyes la estructura con los prompts guiados, y el día 7 ya tienes tu página lista para recibir pagos.
-          </p>
-        </details>
-
-        <details class="p-4 sm:p-6 group">
-          <summary class="text-ui-md text-fg cursor-pointer list-none flex items-center justify-between gap-4">
-            <span>5. Ya uso herramientas de IA gratis, ¿qué tienen de distinto estos prompts y el sistema?</span>
-            <span class="font-mono text-fg-muted group-open:rotate-45 transition-transform text-lg shrink-0">+</span>
-          </summary>
-          <p class="text-body-sm text-fg-muted pt-3">
-            Pedirle ideas sueltas a una IA genera respuestas genéricas que nadie compra. Aquí recibes un taller interactivo donde tus ejercicios alimentan automáticamente 7 prompts especializados: entrevistador de nicho, prueba de 48 h, redactor de ventas, lanzamiento de 7 días, diseñador de territorio mental, secuencia de convicción y redactor diario P.I.S.A. Además, es un sistema vivo que actualizamos cada mes.
-          </p>
-        </details>
-
-        <details class="p-4 sm:p-6 group">
-          <summary class="text-ui-md text-fg cursor-pointer list-none flex items-center justify-between gap-4">
-            <span>6. ¿Cómo recibo los pagos si quiero vender en dólares o a clientes de otros países?</span>
-            <span class="font-mono text-fg-muted group-open:rotate-45 transition-transform text-lg shrink-0">+</span>
-          </summary>
-          <p class="text-body-sm text-fg-muted pt-3">
-            Dentro del módulo Radar de Validación y Plataformas Globales te mostramos paso a paso cómo configurar pasarelas de cobro internacionales simples para recibir pagos con tarjeta o PayPal desde cualquier país sin trámites complicados ni costos fijos mensuales.
-          </p>
-        </details>
-
-        <details class="p-4 sm:p-6 group">
-          <summary class="text-ui-md text-fg cursor-pointer list-none flex items-center justify-between gap-4">
-            <span>7. ¿Qué pasa si entro, reviso el sistema y siento que no es para mí?</span>
-            <span class="font-mono text-fg-muted group-open:rotate-45 transition-transform text-lg shrink-0">+</span>
-          </summary>
-          <p class="text-body-sm text-fg-muted pt-3">
-            Tienes Garantía de 7 días sin riesgo. Entra hoy por $21 USD, abre el taller interactivo, explora las 200 ideas y prueba los 6 bonos. Si sientes que no te da una ruta clara para empaquetar y lanzar tu primer activo digital, nos escribes dentro de los primeros 7 días y te devolvemos el 100 % de tu dinero sin preguntas.
-          </p>
-        </details>
       </div>
     </section>
 
-    <!-- 5. CAPTURA ALTERNATIVA (BOLETÍN EN SUBSTACK EN FONDO NEGRO Y TEXTO BLANCO) -->
-    <section id="boletin" class="rounded-3xl p-6 sm:p-10 shadow-md border border-white/10 space-y-6 text-center" style="background-color: #0A0A0A; color: #FFFFFF;">
-      <div class="space-y-2.5 max-w-2xl mx-auto">
-        <span class="inline-flex items-center h-6 px-3 rounded-pill bg-white/10 text-white/85 font-mono text-ui-xs">
-          Recibe gratis mis notas semanales sobre activos digitales y ejecución
-        </span>
-        <h2 class="section-title text-white pt-1">Construye visión de innovador antes de lanzar</h2>
-        <p class="text-body-md text-white/80">
-          Si todavía estás explorando qué idea empaquetar, únete gratis a nuestra semanal. Cada semana compartimos ejemplos reales de cómo los mejores referentes estructuran sus ideas, diseños de activos validados y herramientas prácticas directo en tu correo para que detectes oportunidades listas para replicar no solo en tu negocio sino también en tu vida.
+    <!-- BLOQUE DE ORIENTACIÓN POR WHATSAPP -->
+    <section class="max-w-2xl mx-auto">
+      <div class="bg-surface rounded-3xl p-6 sm:p-8 border text-center space-y-4">
+        <div class="inline-flex items-center gap-1.5 h-6 px-3 rounded-pill bg-success-subtle text-success-fg font-mono text-ui-xs">
+          <span>💬 Orientación Directa</span>
+        </div>
+        <h2 class="text-xl sm:text-2xl font-bold text-fg">¿No sabes si Propiedad Digital es para ti?</h2>
+        <p class="text-body-sm text-fg-muted">
+          Mándame un mensaje directo con tu oficio, habilidad o idea actual y te oriento personalmente si este sistema te sirve en tu caso antes de que compres.
         </p>
-      </div>
-
-      <div class="flex justify-center overflow-hidden">
-        <iframe src="https://revolucionario.substack.com/embed" width="480" height="320" style="border: 1px solid #262626; background: white;" frameborder="0" scrolling="no" class="w-full max-w-[480px] rounded-2xl"></iframe>
+        <div class="pt-1">
+          <a href="https://wa.me/524445544111?text=Hola%2C%20vi%20la%20p%C3%A1gina%20de%20Propiedad%20Digital%20y%20quiero%20saber%20si%20me%20sirve%20en%20mi%20caso." target="_blank" rel="noopener noreferrer" class="h-11 px-6 rounded-pill bg-brandGreenDeep text-white hover:opacity-95 transition text-ui-sm inline-flex items-center justify-center gap-2 font-medium">
+            <span>Escribirme por WhatsApp (+52 444 554 4111) →</span>
+          </a>
+        </div>
       </div>
     </section>
 
   </main>
 
-  <!-- Footer minimalista + Watermark gigante -->
-  <footer class="max-w-5xl mx-auto px-4 sm:px-6 pt-6 pb-8 border-t space-y-5 overflow-hidden">
-    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-body-sm text-fg-muted">
-      <div class="flex items-center gap-2">
-        <span class="tracking-tight text-base text-fg"><span class="font-bold">Propiedad</span><span class="font-light ml-1">Digital</span></span>
-        <span>·</span>
-        <span>+1,000 clientes en +15 países</span>
-      </div>
-      <div class="flex flex-wrap items-center gap-4 text-ui-xs">
-        <a href="#como-funciona" class="hover:text-fg transition">Método</a>
-        <a href="#sistema-adentro" class="hover:text-fg transition">Contenido</a>
-        <a href="https://payhip.com/buy?s=1&cart_links%5B%5D=Ul6hX&qty%5BUl6hX%5D=1" target="_blank" rel="noopener noreferrer" class="hover:text-fg transition">Acceso $21 USD</a>
-        <a href="#faq" class="hover:text-fg transition">Preguntas</a>
-      </div>
-    </div>
-
-    <div class="text-center">
-      <div class="watermark-brand whitespace-nowrap"><span class="font-bold">Propiedad</span><span class="font-light ml-1.5">Digital</span></div>
+  <footer class="border-t py-8 px-4 sm:px-8 text-center text-body-xs text-fg-muted">
+    <div class="max-w-5xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-2">
+      <span><strong class="text-fg">Propiedad</strong> Digital · @masinnovaciones</span>
+      <span>Todos los derechos reservados · Acceso inmediato tras el pago</span>
     </div>
   </footer>
 
+  <!-- Aviso Legal y Deslinde de Responsabilidad (Filtros Meta & Pasarelas) -->
+  <section class="w-full py-6 px-4 sm:px-8 border-t border-white/10" style="background-color: #0A0A0A; color: #71717A;">
+    <div class="max-w-4xl mx-auto text-center space-y-2" style="font-size: 11px; line-height: 17px;">
+      <p class="font-medium" style="color: #A1A1AA;">Aviso Legal y Deslinde de Responsabilidad:</p>
+      <p>
+        Este producto digital (Propiedad Digital · +INNOVACIONES) tiene fines exclusivamente educativos e informativos sobre arquitectura, empaquetado y comercialización de activos digitales. No garantizamos resultados financieros específicos ni ingresos determinados, ya que el desempeño de cada proyecto depende del criterio, ejecución, oferta y contexto de cada persona.
+      </p>
+      <p>
+        Este sitio y su contenido no forman parte ni están afiliados, patrocinados o respaldados por Meta Platforms, Inc. (Instagram / Facebook) ni por ninguna otra red social mencionada.
+      </p>
+      <p class="pt-1" style="color: #A1A1AA;">
+        © 2026 +INNOVACIONES · Todos los derechos reservados
+      </p>
+    </div>
+  </section>
+
   <script>
-    function switchProductPreview(tab) {
-      document.querySelectorAll('.preview-pane').forEach(el => {
-        el.classList.toggle('hidden', el.id !== 'preview-pane-' + tab);
-      });
-      document.querySelectorAll('.preview-tab-btn').forEach(btn => {
-        const isActive = btn.getAttribute('data-preview-tab') === tab;
-        btn.className = isActive
-          ? 'preview-tab-btn py-1.5 sm:py-1 px-2.5 rounded-lg sm:rounded-pill bg-primary text-primary-foreground transition cursor-pointer text-center'
-          : 'preview-tab-btn py-1.5 sm:py-1 px-2.5 rounded-lg sm:rounded-pill text-fg-muted hover:text-fg transition cursor-pointer text-center';
-      });
-      ['inicio', 'modulo', 'bonos'].forEach(key => {
-        const nav = document.getElementById('mock-nav-' + key);
-        if (!nav) return;
-        if (key === tab) {
-          nav.className = 'w-full flex items-center gap-2 px-2.5 py-1.5 rounded-lg bg-primary text-primary-foreground font-medium text-left cursor-pointer';
+    function switchProductPreview(tabId) {
+      document.querySelectorAll('.preview-screen').forEach(el => {
+        if (el.id === 'preview-screen-' + tabId) {
+          el.classList.remove('hidden');
         } else {
-          nav.className = 'w-full flex items-center gap-2 px-2.5 py-1.5 rounded-lg text-fg-muted hover:bg-subtle text-left cursor-pointer';
+          el.classList.add('hidden');
+        }
+      });
+
+      document.querySelectorAll('.preview-tab-btn').forEach(btn => {
+        if (btn.getAttribute('data-preview-tab') === tabId) {
+          btn.className = 'preview-tab-btn px-3 py-1 rounded-pill text-ui-xs bg-primary text-primary-foreground transition cursor-pointer';
+        } else {
+          btn.className = 'preview-tab-btn px-3 py-1 rounded-pill text-ui-xs bg-surface border text-fg-muted hover:text-fg transition cursor-pointer';
         }
       });
     }
 
     function updateSim() {
-      const price = Math.max(1, parseFloat(document.getElementById('asset-price').value) || 25);
-      const breakeven = Math.ceil(21 / price);
-      const thousand = Math.ceil(1000 / price);
-      const summary = document.getElementById('sim-summary');
-      if (!summary) return;
-      if (breakeven === 1) {
-        summary.innerHTML = 'Si vendes tu activo en <strong>$' + price + ' USD</strong>, con tu primer cliente ya estás en ganancia y con <strong>' + thousand + ' ventas</strong> alcanzas tus primeros <strong>$1,000 USD</strong> propios.';
-      } else {
-        summary.innerHTML = 'Si vendes tu activo en <strong>$' + price + ' USD</strong>, con <strong>' + breakeven + ' ventas</strong> cubres tu inversión inicial y con <strong>' + thousand + ' ventas</strong> alcanzas <strong>$1,000 USD</strong> propios.';
-      }
+      const price = Math.max(1, parseFloat(document.getElementById('sim-price')?.value) || 25);
+      const sales = Math.max(1, parseInt(document.getElementById('sim-sales')?.value, 10) || 40);
+      const total = price * sales;
+      const daily = (sales / 30).toFixed(1);
+      const roi = Math.max(1, Math.ceil(21 / price));
+
+      const totalEl = document.getElementById('sim-total');
+      const dailyEl = document.getElementById('sim-daily');
+      const roiEl = document.getElementById('sim-roi');
+
+      if (totalEl) totalEl.textContent = '$' + total.toLocaleString('en-US') + ' USD';
+      if (dailyEl) dailyEl.textContent = daily + ' ventas';
+      if (roiEl) roiEl.textContent = roi + ' venta(s)';
     }
 
-    updateSim();
+    window.addEventListener('DOMContentLoaded', () => {
+      updateSim();
+    });
   </script>
 </body>
 </html>
